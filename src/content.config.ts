@@ -12,6 +12,7 @@ const rolls = defineCollection({
     year: z.number(),
     note: z.string(),
     ambient: z.string(),
+    layout: z.array(z.enum(["A", "B", "C"])).optional(),
     photos: z.array(
       z.object({
         file: z.string(),
@@ -19,6 +20,9 @@ const rolls = defineCollection({
         alt: z.string(),
         story: z.string(),
         subject: z.string().optional(),
+        lighting: z.string().optional(),
+        size: z.enum(["large", "medium", "small"]).optional(),
+        ratio: z.enum(["4:5", "2:3", "3:2"]).optional(),
         focus: z.object({
           x: z.number().min(0).max(1),
           y: z.number().min(0).max(1),

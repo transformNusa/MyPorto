@@ -32,12 +32,14 @@ const setupPhotography = () => {
   const cursor = document.querySelector<HTMLElement>("[data-camera-cursor]");
   const cursorLabel = cursor?.querySelector<HTMLElement>(".camera-cursor__label");
   const intro = document.querySelector<HTMLElement>("[data-film-intro]");
+  const lightboxLighting = dialog?.querySelector<HTMLElement>("[data-lightbox-lighting]");
+  const lightboxGrid = dialog?.querySelector<HTMLButtonElement>("[data-lightbox-grid]");
 
   if (!frames.length) return;
   if (
     !counter || !dialog || !lightboxImage || !lightboxCount || !lightboxRoll
     || !lightboxTitle || !lightboxStory || !lightboxSubject || !lightboxExif
-    || !cursor || !cursorLabel || !intro
+    || !cursor || !cursorLabel || !intro || !lightboxLighting
   ) {
     throw new Error("Photography interactions are missing required page elements.");
   }
@@ -151,6 +153,22 @@ const setupPhotography = () => {
     });
   };
 
+  const settingsToggle = page.querySelector<HTMLButtonElement>("[data-settings-toggle]");
+  const settingsPanel = page.querySelector<HTMLElement>("[data-settings-panel]");
+  settingsToggle?.addEventListener("click", () => {
+    if (!settingsPanel) return;
+    const open = settingsToggle.getAttribute("aria-expanded") === "true";
+    settingsToggle.setAttribute("aria-expanded", String(!open));
+    settingsPanel.hidden = open;
+  });
+  document.addEventListener("click", (event) => {
+    if (!settingsPanel || !settingsToggle || settingsPanel.hidden) return;
+    if (!settingsPanel.contains(event.target as Node) && !settingsToggle.contains(event.target as Node)) {
+      settingsPanel.hidden = true;
+      settingsToggle.setAttribute("aria-expanded", "false");
+    }
+  });
+
   const showPhoto = (index: number, playSound = false) => {
     const opener = uniquePhotos[(index + uniquePhotos.length) % uniquePhotos.length];
     if (!opener) throw new Error(`Missing portrait at sequence position ${index + 1}.`);
@@ -166,6 +184,9 @@ const setupPhotography = () => {
       ? `${opener.dataset.photoSubject} · DENGAN IZIN`
       : "";
     lightboxExif.textContent = exifCaption(exifFor(opener));
+    const lighting = opener.dataset.photoLighting;
+    lightboxLighting.hidden = !lighting;
+    lightboxLighting.textContent = lighting ? `LIGHTING · ${lighting}` : "";
 
     const activeIndex = uniquePhotos.indexOf(opener);
     preload(activeIndex - 1);
@@ -188,6 +209,12 @@ const setupPhotography = () => {
     returnFocusTo = null;
   });
   dialog.querySelector("[data-lightbox-close]")?.addEventListener("click", () => dialog.close());
+  lightboxGrid?.addEventListener("click", () => {
+    const enabled = lightboxGrid.getAttribute("aria-pressed") !== "true";
+    lightboxGrid.setAttribute("aria-pressed", String(enabled));
+    lightboxGrid.textContent = enabled ? "GRID ON" : "GRID OFF";
+    dialog.classList.toggle("has-rule-grid", enabled);
+  });
   dialog.querySelector("[data-lightbox-previous]")?.addEventListener("click", () => {
     const active = uniquePhotos.findIndex((opener) => opener.dataset.photoFrame === lightboxRoll.textContent?.split(" · ").at(-1));
     showPhoto(active - 1, true);
@@ -304,12 +331,165 @@ const setupPhotography = () => {
       const slug = link.dataset.rasaLink;
       const target = slug ? rollList?.querySelector<HTMLElement>(`[data-roll="${slug}"]`) : null;
       if (!target || !rollList) return;
-      rollList.prepend(target);
       page.style.setProperty("--selected-ambient", target.dataset.ambient ?? "transparent");
       rasaLinks.forEach((item) => item.setAttribute("aria-current", String(item === link)));
       requestAnimationFrame(() => ScrollTrigger.refresh());
     });
   });
+
+  const validFrames = new Set(openers.map((opener) => opener.dataset.photoFrame ?? "").filter(Boolean));
+  const readFavorites = () => {
+    const url = new URL(window.location.href);
+    const urlFrames = (url.searchParams.get("fav") ?? "")
+      .split(",")
+      .map((frame) => frame.trim())
+      .filter((frame) => validFrames.has(frame));
+    const storedFrames = (localStorage.getItem("darkroom-favorites") ?? "")
+      .split(",")
+      .map((frame) => frame.trim())
+      .filter((frame) => validFrames.has(frame));
+    const urlHasFavorites = url.searchParams.has("fav");
+    return urlHasFavorites ? [...new Set(urlFrames)] : [...new Set(storedFrames)];
+  };
+
+  let favorites = readFavorites();
+  const favoritesBanner = page.querySelector<HTMLElement>("[data-favorites-banner]");
+  const favoritesTray = page.querySelector<HTMLElement>("[data-favorites-tray]");
+  const favoritesCount = page.querySelector<HTMLElement>("[data-favorites-count]");
+  const clearFavorites = page.querySelector<HTMLAnchorElement>("[data-clear-favorites]");
+  const sendFavorites = page.querySelector<HTMLButtonElement>("[data-send-favorites]");
+  const shareFavorites = page.querySelector<HTMLButtonElement>("[data-share-favorites]");
+  const sessionLink = page.querySelector<HTMLAnchorElement>("[data-session-link]");
+
+  const favoritesHref = (phone: string, text: string) => {
+    const base = phone ? `https://wa.me/${phone}` : "https://wa.me/";
+    return `${base}?text=${encodeURIComponent(text)}`;
+  };
+
+  const renderFavorites = () => {
+    const sorted = [...favorites].sort();
+    openers.forEach((opener) => {
+      const frame = opener.dataset.photoFrame ?? "";
+      const button = opener.parentElement?.querySelector<HTMLButtonElement>(`[data-favorite-toggle][data-frame="${frame}"]`);
+      if (!button) return;
+      const selected = favorites.includes(frame);
+      button.setAttribute("aria-pressed", String(selected));
+      button.setAttribute("aria-label", selected
+        ? `Hapus frame ${frame} dari favorit`
+        : `Tambah frame ${frame} ke favorit`);
+    });
+
+    const url = new URL(window.location.href);
+    if (sorted.length) url.searchParams.set("fav", sorted.join(","));
+    else url.searchParams.delete("fav");
+    window.history.replaceState({}, "", url);
+    localStorage.setItem("darkroom-favorites", sorted.join(","));
+
+    if (favoritesCount) favoritesCount.textContent = `${sorted.length} favorit`;
+    if (favoritesTray) favoritesTray.hidden = sorted.length === 0;
+    if (favoritesBanner) favoritesBanner.hidden = !new URL(window.location.href).searchParams.has("fav");
+    const absoluteUrl = window.location.href;
+    if (sendFavorites) {
+      sendFavorites.onclick = () => {
+        const phone = page.dataset.whatsapp ?? "";
+        const text = `Halo Alip, aku suka frame ${sorted.join(", ")} dari webmu. Ini pilihanku: ${absoluteUrl}`;
+        window.open(favoritesHref(phone, text), "_blank", "noopener,noreferrer");
+      };
+    }
+    if (shareFavorites) {
+      shareFavorites.onclick = async () => {
+        const text = `Halo Alip, aku suka frame ${sorted.join(", ")} dari webmu. Ini pilihanku: ${absoluteUrl}`;
+        if (navigator.share) {
+          await navigator.share({ text }).catch(() => undefined);
+        } else {
+          window.open(favoritesHref("", text), "_blank", "noopener,noreferrer");
+        }
+      };
+    }
+    if (sessionLink) {
+      const phone = page.dataset.whatsapp ?? "";
+      const suffix = sorted.length ? ` Frame favoritku: ${sorted.join(", ")}.` : "";
+      const text = `Halo Alip, aku tertarik untuk memesan sesi foto.${suffix}`;
+      sessionLink.href = favoritesHref(phone, text);
+      sessionLink.target = "_blank";
+      sessionLink.rel = "noopener noreferrer";
+    }
+  };
+
+  page.querySelectorAll<HTMLButtonElement>("[data-favorite-toggle]").forEach((button) => {
+    button.addEventListener("click", () => {
+      const frame = button.dataset.frame ?? "";
+      favorites = favorites.includes(frame)
+        ? favorites.filter((item) => item !== frame)
+        : [...favorites, frame];
+      renderFavorites();
+
+      if (!reducedMotion) {
+        page.querySelectorAll<HTMLElement>("[data-lamp-control]").forEach((lamp) => {
+          const frame = lamp.closest<HTMLElement>("[data-frame]");
+          if (!frame) return;
+          const image = frame.querySelector<HTMLElement>(".portrait-frame__image");
+          const reset = lamp.querySelector<HTMLButtonElement>("[data-lamp-reset]");
+          let lampX = 50;
+          let lampY = 50;
+          const applyLamp = () => {
+            frame.style.setProperty("--lamp-x", `${lampX}%`);
+            frame.style.setProperty("--lamp-y", `${lampY}%`);
+            lamp.setAttribute("aria-valuenow", String(Math.round(lampX)));
+            lamp.style.setProperty("--lamp-x", `${lampX}%`);
+            lamp.style.setProperty("--lamp-y", `${lampY}%`);
+            image?.classList.add("is-lit");
+          };
+          const resetLamp = () => {
+            lampX = 50;
+            lampY = 50;
+            frame.style.removeProperty("--lamp-x");
+            frame.style.removeProperty("--lamp-y");
+            lamp.style.removeProperty("--lamp-x");
+            lamp.style.removeProperty("--lamp-y");
+            lamp.setAttribute("aria-valuenow", "50");
+            image?.classList.remove("is-lit");
+          };
+          lamp.addEventListener("pointerdown", (event) => {
+            lamp.setPointerCapture(event.pointerId);
+            const move = (pointerEvent: PointerEvent) => {
+              const bounds = frame.getBoundingClientRect();
+              lampX = Math.max(0, Math.min(100, ((pointerEvent.clientX - bounds.left) / bounds.width) * 100));
+              lampY = Math.max(0, Math.min(100, ((pointerEvent.clientY - bounds.top) / bounds.height) * 100));
+              applyLamp();
+            };
+            move(event);
+            lamp.addEventListener("pointermove", move);
+            lamp.addEventListener("pointerup", () => lamp.removeEventListener("pointermove", move), { once: true });
+          });
+          lamp.addEventListener("keydown", (event) => {
+            if (event.key === "Escape") {
+              event.preventDefault();
+              resetLamp();
+              return;
+            }
+            const step = event.shiftKey ? 10 : 2;
+            if (event.key === "ArrowLeft") lampX -= step;
+            else if (event.key === "ArrowRight") lampX += step;
+            else if (event.key === "ArrowUp") lampY -= step;
+            else if (event.key === "ArrowDown") lampY += step;
+            else return;
+            event.preventDefault();
+            lampX = Math.max(0, Math.min(100, lampX));
+            lampY = Math.max(0, Math.min(100, lampY));
+            applyLamp();
+          });
+          reset?.addEventListener("click", resetLamp);
+        });
+      }
+    });
+  });
+  clearFavorites?.addEventListener("click", (event) => {
+    event.preventDefault();
+    favorites = [];
+    renderFavorites();
+  });
+  renderFavorites();
 
   document.querySelectorAll<HTMLElement>(".film-strip-scroll").forEach((track) => {
     track.addEventListener("wheel", (event) => {
