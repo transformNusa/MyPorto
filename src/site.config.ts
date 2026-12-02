@@ -1,7 +1,7 @@
 export const siteConfig = {
   url: "https://aliptabahsaputro.netlify.app",
   // TODO: isi nomor WhatsApp internasional menggunakan digit saja, tanpa "+" atau angka 0 di depan.
-  whatsapp: "",
+  whatsapp: "621575588516",
   rolls: {
     fokus: { backdrop: "#3B4652" },
     gairah: { backdrop: "#5A1F26" },
