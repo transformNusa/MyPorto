@@ -1,0 +1,179 @@
+---
+import { getCollection } from "astro:content";
+import BaseLayout from "../layouts/BaseLayout.astro";
+import PhotoFrame from "../components/PhotoFrame.astro";
+import photoManifestJson from "../generated/photo-manifest.json";
+import { site } from "../data/site";
+
+const rolls = (await getCollection("rolls")).sort(
+  (first, second) => first.data.order - second.data.order,
+);
+const totalFrames = rolls.reduce((total, roll) => total + roll.data.photos.length, 0);
+const featuredRoll = rolls[0];
+const featuredPhoto = featuredRoll?.data.photos[0];
+const manifest = photoManifestJson as {
+  photos: Record<string, { variants: { webp: Array<{ src: string }> } }>;
+};
+const heroImage = featuredPhoto ? manifest.photos[featuredPhoto.file]?.variants.webp.at(-1)?.src : undefined;
+let frameOffset = 0;
+const rollOffsets = rolls.map((roll) => {
+  const offset = frameOffset;
+  frameOffset += roll.data.photos.length;
+  return offset;
+});
+---
+
+<BaseLayout
+  title="Photography"
+  description="Catatan tentang kota, cahaya, dan pertemuan kecil dalam lima suasana."
+  active="photography"
+  ogImage={heroImage}
+>
+  <main
+    id="main"
+    class="photography-page"
+    style={`--selected-ambient: ${featuredRoll?.data.ambient ?? "transparent"}`}
+  >
+    <div class="world-shell">
+      {featuredRoll && featuredPhoto && (
+        <section class="photography-hero" aria-labelledby="page-title">
+          <div class="photography-hero__portrait">
+            <PhotoFrame
+              photo={featuredPhoto}
+              rasa={featuredRoll.data.rasa}
+              position={1}
+              total={totalFrames}
+              layout="featured"
+            />
+          </div>
+          <div class="photography-hero__copy">
+            <p class="photography-hero__eyebrow eyebrow">DARKROOM / RASA EDITION · PORTRAIT PHOTOGRAPHY</p>
+            <h1 id="page-title">{site.displayName}</h1>
+            <p class="photography-hero__motto">Kota bergerak. Ada rasa yang memilih tinggal.</p>
+            <span class="photography-hero__rasa">{featuredRoll.data.rasa}.</span>
+            <p class="photography-hero__story">{featuredPhoto.story}</p>
+            <details class="story-reveal">
+              <summary>Baca ceritanya <span aria-hidden="true">↗</span></summary>
+              <p>{featuredPhoto.story}</p>
+              {featuredPhoto.subject && <small>{featuredPhoto.subject} · dengan izin</small>}
+            </details>
+          </div>
+        </section>
+      )}
+
+      <div class="photography-controls">
+        <output class="frame-counter mono" data-frame-counter aria-live="polite">
+          FRAME 01 / {String(totalFrames).padStart(2, "0")}
+        </output>
+        <div class="darkroom-tools" role="group" aria-label="Pengaturan tampilan">
+          <button class="mono" type="button" data-tint-toggle aria-pressed="true">TINT ON</button>
+          <button class="mono" type="button" data-shutter-toggle aria-pressed="false">SHUTTER OFF</button>
+        </div>
+      </div>
+
+      <nav class="rasa-picker" aria-label="Pilih rasa">
+        <span class="mono">PILIH RASA</span>
+        {rolls.map((roll, index) => (
+          <a
+            href={`#roll-${roll.data.slug}`}
+            data-rasa-link={roll.data.slug}
+            aria-current={index === 0 ? "true" : undefined}
+          >
+            {roll.data.rasa}
+          </a>
+        ))}
+      </nav>
+
+      <div class="roll-index mono">
+        <span>KUMPULAN FOTO / {String(totalFrames).padStart(2, "0")} BINGKAI</span>
+        <span>{String(rolls.length).padStart(2, "0")} ROLLS · BY FEELING</span>
+      </div>
+
+      <div class="roll-list" data-roll-list>
+        {rolls.map((roll, rollIndex) => {
+          const offset = rollOffsets[rollIndex] ?? 0;
+          const galleryPhotos = rollIndex === 0 ? roll.data.photos.slice(1) : roll.data.photos;
+
+          return (
+            <section
+              class="roll-section"
+              id={`roll-${roll.data.slug}`}
+              aria-labelledby={`roll-title-${roll.data.slug}`}
+              data-roll={roll.data.slug}
+              data-ambient={roll.data.ambient}
+              style={`--roll-ambient: ${roll.data.ambient}`}
+            >
+              <header class="roll-section__heading">
+                <span class="roll-section__serial mono">ROLL {String(roll.data.order).padStart(2, "0")} / {roll.data.year}</span>
+                <h2 id={`roll-title-${roll.data.slug}`}>{roll.data.rasa}<em>.</em></h2>
+                <p>{roll.data.note}</p>
+              </header>
+
+              <section class="photo-essay" aria-labelledby={`essay-${roll.data.slug}`}>
+                <div class="photo-essay__heading">
+                  <h3 id={`essay-${roll.data.slug}`}>Catatan dari perjalanan.</h3>
+                  <span class="mono">{String(galleryPhotos.length + (rollIndex === 0 ? 1 : 0)).padStart(2, "0")} BINGKAI</span>
+                </div>
+                <div class="photo-essay__grid">
+                  {galleryPhotos.map((photo, photoIndex) => (
+                    <PhotoFrame
+                      photo={photo}
+                      rasa={roll.data.rasa}
+                      position={offset + photoIndex + (rollIndex === 0 ? 2 : 1)}
+                      total={totalFrames}
+                      layout="contact"
+                    />
+                  ))}
+                </div>
+              </section>
+
+            </section>
+          );
+        })}
+      </div>
+
+      <a class="next-frame-invitation" href="/about/#contact">
+        <span class="mono">MUNGKIN CERITA BERIKUTNYA</span>
+        <strong>Ada cerita yang ingin kau abadikan?</strong>
+        <span aria-hidden="true">↗</span>
+      </a>
+    </div>
+  </main>
+
+  <div class="camera-cursor" data-camera-cursor aria-hidden="true">
+    <span class="camera-cursor__mark"></span>
+    <span class="camera-cursor__label"></span>
+  </div>
+
+  <dialog class="lightbox" aria-labelledby="lightbox-title">
+    <div class="lightbox__top">
+      <span class="lightbox__count mono" data-lightbox-count aria-live="polite"></span>
+      <button class="lightbox__close mono" type="button" data-lightbox-close aria-label="Tutup foto">
+        TUTUP <span aria-hidden="true">×</span>
+      </button>
+    </div>
+    <div class="lightbox__stage" data-lightbox-stage>
+      <button class="lightbox__arrow lightbox__arrow--previous mono" type="button" data-lightbox-previous aria-label="Foto sebelumnya">←</button>
+      <img class="lightbox__image" data-lightbox-image alt="" />
+      <button class="lightbox__arrow lightbox__arrow--next mono" type="button" data-lightbox-next aria-label="Foto berikutnya">→</button>
+    </div>
+    <aside class="lightbox__caption">
+      <p class="lightbox__roll mono" data-lightbox-roll></p>
+      <h2 id="lightbox-title"></h2>
+      <p class="lightbox__story" data-lightbox-story></p>
+      <p class="lightbox__subject mono" data-lightbox-subject hidden></p>
+      <p class="lightbox__exif mono" data-lightbox-exif></p>
+      <span class="lightbox__keyboard mono">← → JELAJAH · ESC TUTUP</span>
+    </aside>
+  </dialog>
+
+  <div class="film-intro" data-film-intro hidden aria-hidden="true">
+    <div class="film-intro__frame">
+      <span class="film-intro__label mono">DARKROOM · RASA EDITION</span>
+      <span class="film-intro__count" data-film-count aria-live="off">3</span>
+      <button class="film-intro__skip mono" type="button" data-intro-skip>LEWATI INTRO ↗</button>
+    </div>
+  </div>
+
+  <script src="../scripts/photography.ts"></script>
+</BaseLayout>

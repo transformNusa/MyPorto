@@ -1,0 +1,1464 @@
+{
+  "photos": {
+    "6082434519282684768-2.jpg": {
+      "width": 853,
+      "height": 1280,
+      "placeholder": "data:image/webp;base64,UklGRpQAAABXRUJQVlA4IIgAAAAQBQCdASoYACQAPwFwslKrJiSiqrgKAWAgCWUAAKGfvjKPH1XsyRIVSDVZqXCtsifgAP73ceXSHnucIoG8dr+ccdxpsHBzDyNKv/Qe7SFza72BIMMkJXMC2f8t1YbcpWwB9A3m5C86Px+xUNpwJZF1+VYHABc45Hni8KtM8iX5mJ1RdCgbAAAA",
+      "exif": {
+        "camera": null,
+        "lens": null,
+        "focalLength": null,
+        "aperture": null,
+        "shutter": null,
+        "iso": null,
+        "date": "2026-11-30"
+      },
+      "variants": {
+        "avif": [
+          {
+            "src": "/images/processed/rindu/6082434519282684768-2-480.avif",
+            "width": 480,
+            "height": 720
+          },
+          {
+            "src": "/images/processed/rindu/6082434519282684768-2-853.avif",
+            "width": 853,
+            "height": 1280
+          }
+        ],
+        "webp": [
+          {
+            "src": "/images/processed/rindu/6082434519282684768-2-480.webp",
+            "width": 480,
+            "height": 720
+          },
+          {
+            "src": "/images/processed/rindu/6082434519282684768-2-853.webp",
+            "width": 853,
+            "height": 1280
+          }
+        ]
+      }
+    },
+    "6082434519282684771-2.jpg": {
+      "width": 978,
+      "height": 1467,
+      "placeholder": "data:image/webp;base64,UklGRvYAAABXRUJQVlA4IOoAAAAwBgCdASoYACQAPwForFGrJSQiqrgN+WAgCWIAyAVOxy9F+J/6cXkcXdaS0OKks/YSHx1SShyQeujAAP75wy+w1RjzAMerzfm/3AHRM36EioVRnquny/S9tUN8AApvjdDyTlmw9xMJ1iW9g3f0JfjdkMI3jafcIdgmYZKmiT2Ypn3+pp7Is7eI8zuJ/cysEDKhlAPaxGTQjIPU+3vJ0CNf/W+q8Kr07dfh3jTUHoob8leIeD23ioe67oGBAhVRq0Loze7/1TSzOtqjfKZHXKnly8G1glFrhmd41idHbq1UAjC5KPqqHOGAAAA=",
+      "exif": {
+        "camera": null,
+        "lens": null,
+        "focalLength": null,
+        "aperture": null,
+        "shutter": null,
+        "iso": null,
+        "date": "2026-11-30"
+      },
+      "variants": {
+        "avif": [
+          {
+            "src": "/images/processed/rindu/6082434519282684771-2-480.avif",
+            "width": 480,
+            "height": 720
+          },
+          {
+            "src": "/images/processed/rindu/6082434519282684771-2-960.avif",
+            "width": 960,
+            "height": 1440
+          },
+          {
+            "src": "/images/processed/rindu/6082434519282684771-2-978.avif",
+            "width": 978,
+            "height": 1467
+          }
+        ],
+        "webp": [
+          {
+            "src": "/images/processed/rindu/6082434519282684771-2-480.webp",
+            "width": 480,
+            "height": 720
+          },
+          {
+            "src": "/images/processed/rindu/6082434519282684771-2-960.webp",
+            "width": 960,
+            "height": 1440
+          },
+          {
+            "src": "/images/processed/rindu/6082434519282684771-2-978.webp",
+            "width": 978,
+            "height": 1467
+          }
+        ]
+      }
+    },
+    "6082434519282684782-2.jpg": {
+      "width": 654,
+      "height": 981,
+      "placeholder": "data:image/webp;base64,UklGRnYAAABXRUJQVlA4IGoAAAAQBACdASoYACQAPwFsrVArJaQiqqwBYCAJYwDM0FEuZfLUWJa+l7/TAAD+9IKOgZ3N7/94ZYRwCvYyk1kFLTF6C4fRw5pcT1ulVc3hnfqsJ/eT1e8aC+HHUtv9BwWe0jzfGIm6vDZQsAAA",
+      "exif": {
+        "camera": null,
+        "lens": null,
+        "focalLength": null,
+        "aperture": null,
+        "shutter": null,
+        "iso": null,
+        "date": "2026-11-30"
+      },
+      "variants": {
+        "avif": [
+          {
+            "src": "/images/processed/rindu/6082434519282684782-2-480.avif",
+            "width": 480,
+            "height": 720
+          },
+          {
+            "src": "/images/processed/rindu/6082434519282684782-2-654.avif",
+            "width": 654,
+            "height": 981
+          }
+        ],
+        "webp": [
+          {
+            "src": "/images/processed/rindu/6082434519282684782-2-480.webp",
+            "width": 480,
+            "height": 720
+          },
+          {
+            "src": "/images/processed/rindu/6082434519282684782-2-654.webp",
+            "width": 654,
+            "height": 981
+          }
+        ]
+      }
+    },
+    "6082434519282684788-2.jpg": {
+      "width": 796,
+      "height": 1194,
+      "placeholder": "data:image/webp;base64,UklGRggBAABXRUJQVlA4IPwAAAAwBgCdASoYACQAPwFwsVCrJiSiqqoBYCAJQBZwAgZtcr9iPpyxZI1lp4lJxovSJWUwB0Z6w+FnMLgAAP6Gd4VLy06YVwYNpkPghCHh+rDpGEDArwiWSCQ/a4xK72Nu9uwUnEkWPppmaPuhuAo2Uvrq7u7u4zjqBsFAQRQU9P6RHZAttZ5lWT4DZl4XEyYEqNFM3i5AhHJgCINqYN/S1z7eDKMM0RTOZPgo6XYI8JHMVWWHuTjngcWBcrVCfHcGNRdepQFfo9jIR9NpTktuLtC+uv0xGOUNQPhR8L4s9hKvbM/c6TCBhxxMTbVsRqnSzf84gx8zOnAhAKhoAAA=",
+      "exif": {
+        "camera": null,
+        "lens": null,
+        "focalLength": null,
+        "aperture": null,
+        "shutter": null,
+        "iso": null,
+        "date": "2026-11-30"
+      },
+      "variants": {
+        "avif": [
+          {
+            "src": "/images/processed/rindu/6082434519282684788-2-480.avif",
+            "width": 480,
+            "height": 720
+          },
+          {
+            "src": "/images/processed/rindu/6082434519282684788-2-796.avif",
+            "width": 796,
+            "height": 1194
+          }
+        ],
+        "webp": [
+          {
+            "src": "/images/processed/rindu/6082434519282684788-2-480.webp",
+            "width": 480,
+            "height": 720
+          },
+          {
+            "src": "/images/processed/rindu/6082434519282684788-2-796.webp",
+            "width": 796,
+            "height": 1194
+          }
+        ]
+      }
+    },
+    "6082434519282684789-2.jpg": {
+      "width": 947,
+      "height": 1421,
+      "placeholder": "data:image/webp;base64,UklGRpwAAABXRUJQVlA4IJAAAABQBQCdASoYACQAPwFws1IrJiSjqrgKAWAgCWMAwrOwARwdYnUuwhVDNKFBJ0+UD7e3uIAA/uMufNlRo7FINFwhURg+AxwD35+LFsVYix3mp8+xSPyFgoG0z8uGb2fuTrha/FqZUe9RiU5opx1xOCRsN/Kr4b5RxyNv03GljjHOLWLZX+t/dmCbYE0ufiQAAAA=",
+      "exif": {
+        "camera": null,
+        "lens": null,
+        "focalLength": null,
+        "aperture": null,
+        "shutter": null,
+        "iso": null,
+        "date": "2026-11-30"
+      },
+      "variants": {
+        "avif": [
+          {
+            "src": "/images/processed/rindu/6082434519282684789-2-480.avif",
+            "width": 480,
+            "height": 720
+          },
+          {
+            "src": "/images/processed/rindu/6082434519282684789-2-947.avif",
+            "width": 947,
+            "height": 1421
+          }
+        ],
+        "webp": [
+          {
+            "src": "/images/processed/rindu/6082434519282684789-2-480.webp",
+            "width": 480,
+            "height": 720
+          },
+          {
+            "src": "/images/processed/rindu/6082434519282684789-2-947.webp",
+            "width": 947,
+            "height": 1421
+          }
+        ]
+      }
+    },
+    "6082434519282684790-2.jpg": {
+      "width": 1056,
+      "height": 1584,
+      "placeholder": "data:image/webp;base64,UklGRsAAAABXRUJQVlA4ILQAAAAQBQCdASoYACQAPwFysVIrJqSjpWzJYCAJQBmaAV6oSu0usNyQ0Vx5MS3yqGMhe5SwAP7baPNSUEJPIP9Htq/BvoJ4DdD9wCCCWer3Awm8mdTI5xB6KYc3AmmYoU+B2DsS0HDtKA56EQ+gObauUXTHMp88m0q2XJvarA6ANI0ZJm7i6nPxoHu8TsN2OSlGI+BZ5KcO9ncLgfk0++DMzASyazvnmDpZPbJckvZMDz+EKZAAAAA=",
+      "exif": {
+        "camera": null,
+        "lens": null,
+        "focalLength": null,
+        "aperture": null,
+        "shutter": null,
+        "iso": null,
+        "date": "2026-11-30"
+      },
+      "variants": {
+        "avif": [
+          {
+            "src": "/images/processed/rindu/6082434519282684790-2-480.avif",
+            "width": 480,
+            "height": 720
+          },
+          {
+            "src": "/images/processed/rindu/6082434519282684790-2-960.avif",
+            "width": 960,
+            "height": 1440
+          },
+          {
+            "src": "/images/processed/rindu/6082434519282684790-2-1056.avif",
+            "width": 1056,
+            "height": 1584
+          }
+        ],
+        "webp": [
+          {
+            "src": "/images/processed/rindu/6082434519282684790-2-480.webp",
+            "width": 480,
+            "height": 720
+          },
+          {
+            "src": "/images/processed/rindu/6082434519282684790-2-960.webp",
+            "width": 960,
+            "height": 1440
+          },
+          {
+            "src": "/images/processed/rindu/6082434519282684790-2-1056.webp",
+            "width": 1056,
+            "height": 1584
+          }
+        ]
+      }
+    },
+    "6082434519282684792-2.jpg": {
+      "width": 1001,
+      "height": 1501,
+      "placeholder": "data:image/webp;base64,UklGRgABAABXRUJQVlA4IPQAAAAQBwCdASoYACQAPwFwtFIrJiUiqrgKAWAgCWQAqSa973eI/wdJAj0ockSdQ5aMLxQ0m5vhz85WwZ1U36BvhixMAAD+uQEL4GZsa3YcRjqz5HUPGMHg9imThjGMGdCQpwMNqBzehVGt18G2Ft8OBjgyGh5QVMWThH0FgroNSXet641mKDZlqQUFsN4HgC7ZTqUBBiCPbmg/oP24Ut9BvRN+4j1BraDLzr0ppX+P2UBiuMEpINwk7V+P6LK25jhSEbDZwnsSWrBV0IGR976g0mXqldTqy9XveF3lmqnC+KBDz3QNwpJ0sdTOV22EtQEAthApI3AA",
+      "exif": {
+        "camera": null,
+        "lens": null,
+        "focalLength": null,
+        "aperture": null,
+        "shutter": null,
+        "iso": null,
+        "date": "2026-11-30"
+      },
+      "variants": {
+        "avif": [
+          {
+            "src": "/images/processed/rindu/6082434519282684792-2-480.avif",
+            "width": 480,
+            "height": 720
+          },
+          {
+            "src": "/images/processed/rindu/6082434519282684792-2-960.avif",
+            "width": 960,
+            "height": 1440
+          },
+          {
+            "src": "/images/processed/rindu/6082434519282684792-2-1001.avif",
+            "width": 1001,
+            "height": 1501
+          }
+        ],
+        "webp": [
+          {
+            "src": "/images/processed/rindu/6082434519282684792-2-480.webp",
+            "width": 480,
+            "height": 720
+          },
+          {
+            "src": "/images/processed/rindu/6082434519282684792-2-960.webp",
+            "width": 960,
+            "height": 1440
+          },
+          {
+            "src": "/images/processed/rindu/6082434519282684792-2-1001.webp",
+            "width": 1001,
+            "height": 1501
+          }
+        ]
+      }
+    },
+    "6082434519282684769-2.jpg": {
+      "width": 917,
+      "height": 1375,
+      "placeholder": "data:image/webp;base64,UklGRlQBAABXRUJQVlA4IEgBAAAQCACdASoYACQAPwFuq1CrJiOiqqwBYCAJZACByHi5S6Jlrahw7rLkc8z9cdtoDn0zUYpXBhX/oEmiyb+VYuSVvDoJnOX0gAoAAP6ByaUahdSljSz3tCLanDz66WuqCheVTL/NQnO9WkoiPTf3ELiGoMIF4vuVFGCGKEA4wt+63ETIv4QR0k3mTqfPUvJm8HwiZLHeXY3FQTJtH16sqfQKfM56Iq5GRrZjUpf66pGzrAtqu6bokynnmyoetA3S7wcoqTugvgwb4EIRA1agqZdreK8rTg1PlrRYVnIqSMy7eTRZPEno8GLaglaturlM1YKd9shF6tZw59khxJ7IPTNy8YbFQSksowWXV1DeEp5L2w6RltN3nYuiwOF1UGviXhp1KYTDKlK7SQa5qCf08XCdT1qIf/67kdk4j0Jo5emgaxOgVVLwcEAA",
+      "exif": {
+        "camera": null,
+        "lens": null,
+        "focalLength": null,
+        "aperture": null,
+        "shutter": null,
+        "iso": null,
+        "date": "2026-11-30"
+      },
+      "variants": {
+        "avif": [
+          {
+            "src": "/images/processed/hangat/6082434519282684769-2-480.avif",
+            "width": 480,
+            "height": 720
+          },
+          {
+            "src": "/images/processed/hangat/6082434519282684769-2-917.avif",
+            "width": 917,
+            "height": 1375
+          }
+        ],
+        "webp": [
+          {
+            "src": "/images/processed/hangat/6082434519282684769-2-480.webp",
+            "width": 480,
+            "height": 720
+          },
+          {
+            "src": "/images/processed/hangat/6082434519282684769-2-917.webp",
+            "width": 917,
+            "height": 1375
+          }
+        ]
+      }
+    },
+    "6082434519282684776-2.jpg": {
+      "width": 1054,
+      "height": 1581,
+      "placeholder": "data:image/webp;base64,UklGRqgAAABXRUJQVlA4IJwAAADQBACdASoYACQAPwFqr08rJiSiKqwBYCAJZQDDrBZnTfVcE0uRWx94dzpXjIv0AAD+6Mm0XSBhH1o3cqhLL76fsfBYuUdK6LZhnytMYc3X4nJBPuD4ZviEJhE1k/fV1XIXs1uTY6Yw49T7ZzKoNf0HikEV1MBbNpiIjZgqIdy9RyIY88eCoy2CpEzix8zPNsNZ0u3acYL9sktAAAA=",
+      "exif": {
+        "camera": null,
+        "lens": null,
+        "focalLength": null,
+        "aperture": null,
+        "shutter": null,
+        "iso": null,
+        "date": "2026-11-30"
+      },
+      "variants": {
+        "avif": [
+          {
+            "src": "/images/processed/hangat/6082434519282684776-2-480.avif",
+            "width": 480,
+            "height": 720
+          },
+          {
+            "src": "/images/processed/hangat/6082434519282684776-2-960.avif",
+            "width": 960,
+            "height": 1440
+          },
+          {
+            "src": "/images/processed/hangat/6082434519282684776-2-1054.avif",
+            "width": 1054,
+            "height": 1581
+          }
+        ],
+        "webp": [
+          {
+            "src": "/images/processed/hangat/6082434519282684776-2-480.webp",
+            "width": 480,
+            "height": 720
+          },
+          {
+            "src": "/images/processed/hangat/6082434519282684776-2-960.webp",
+            "width": 960,
+            "height": 1440
+          },
+          {
+            "src": "/images/processed/hangat/6082434519282684776-2-1054.webp",
+            "width": 1054,
+            "height": 1581
+          }
+        ]
+      }
+    },
+    "6082434519282684809-2.jpg": {
+      "width": 770,
+      "height": 1155,
+      "placeholder": "data:image/webp;base64,UklGRi4BAABXRUJQVlA4ICIBAACQBgCdASoYACQAPwF0s1MrJqSipWsxYCAJZAC1A1MKsAReO8+TrokdQMpFDsrwOoPP/N0X2NB51hU76JyAAPwut+5/nZW201bCdHCWQB+59i9iE8wkvBrZ0dc35+cJG0Pgte7lTWaOyOwUclDz6lAn+NiyTBJZC4fsY0S6wRO4KY496+YlourOdswgqvisMDFMz5eZOh3sj8Z9oR7vd/mH9sVoxTXDiMTtc+m9pN4QDb53zmWTiHdxLYGFDRqqnsCw11zlCzRldPFFH9J/VfQ9VTQ5qVoT/wA+UDzADpscmSPh4WHqKM3vp+Q7UcKZQUcB3mMXJcS3MT7AdcTw0UPLNCPkmU3Wztl44Z1DVNgKa/HQZlKrU3DYcMu8d2gOnaAAAA==",
+      "exif": {
+        "camera": null,
+        "lens": null,
+        "focalLength": null,
+        "aperture": null,
+        "shutter": null,
+        "iso": null,
+        "date": "2026-11-30"
+      },
+      "variants": {
+        "avif": [
+          {
+            "src": "/images/processed/hangat/6082434519282684809-2-480.avif",
+            "width": 480,
+            "height": 720
+          },
+          {
+            "src": "/images/processed/hangat/6082434519282684809-2-770.avif",
+            "width": 770,
+            "height": 1155
+          }
+        ],
+        "webp": [
+          {
+            "src": "/images/processed/hangat/6082434519282684809-2-480.webp",
+            "width": 480,
+            "height": 720
+          },
+          {
+            "src": "/images/processed/hangat/6082434519282684809-2-770.webp",
+            "width": 770,
+            "height": 1155
+          }
+        ]
+      }
+    },
+    "6082434519282684811-2.jpg": {
+      "width": 1184,
+      "height": 1776,
+      "placeholder": "data:image/webp;base64,UklGRo4AAABXRUJQVlA4IIIAAABwBQCdASoYACQAPwFyqk+rJyOiMBVaqWAgCWMAvkgLeryKW8KG8je81ECLWVjzroYPRhoAAP7r5HBOq93q23CZDx8mXzNdS5VluMlYyWjqsx301TR0ekJ6y+qPNVolZg21jr6qk3AbOjOl/tO+urohsfZj1IebmrgzZ1zHG8eN8AAA",
+      "exif": {
+        "camera": null,
+        "lens": null,
+        "focalLength": null,
+        "aperture": null,
+        "shutter": null,
+        "iso": null,
+        "date": "2026-11-30"
+      },
+      "variants": {
+        "avif": [
+          {
+            "src": "/images/processed/hangat/6082434519282684811-2-480.avif",
+            "width": 480,
+            "height": 720
+          },
+          {
+            "src": "/images/processed/hangat/6082434519282684811-2-960.avif",
+            "width": 960,
+            "height": 1440
+          },
+          {
+            "src": "/images/processed/hangat/6082434519282684811-2-1184.avif",
+            "width": 1184,
+            "height": 1776
+          }
+        ],
+        "webp": [
+          {
+            "src": "/images/processed/hangat/6082434519282684811-2-480.webp",
+            "width": 480,
+            "height": 720
+          },
+          {
+            "src": "/images/processed/hangat/6082434519282684811-2-960.webp",
+            "width": 960,
+            "height": 1440
+          },
+          {
+            "src": "/images/processed/hangat/6082434519282684811-2-1184.webp",
+            "width": 1184,
+            "height": 1776
+          }
+        ]
+      }
+    },
+    "6082434519282684812-2.jpg": {
+      "width": 1079,
+      "height": 1618,
+      "placeholder": "data:image/webp;base64,UklGRsgAAABXRUJQVlA4ILwAAAAQBQCdASoYACQAPwFwrlGrJiQisBVYAWAgCUAWcAE/IVNK7oBD5z+k7DF8ls/MFyYAAP6VCvC7US5Gn0usEebfL09dA/sTHox7i2lEGCo1rKwRncXXevwr4HX63ew8SkQ9zZqVTvVQoPBqJvwD6Mm0Qxixw8YjxaYIllX8XIAFc+SsJx9v3u4wl/9I3c2x5UDdj7EAuIYCdPTwjTsaUDcEqi/JqwTt3NHo6PD68R3pWhrZ15yQkypCAAAAAA==",
+      "exif": {
+        "camera": null,
+        "lens": null,
+        "focalLength": null,
+        "aperture": null,
+        "shutter": null,
+        "iso": null,
+        "date": "2026-11-30"
+      },
+      "variants": {
+        "avif": [
+          {
+            "src": "/images/processed/hangat/6082434519282684812-2-480.avif",
+            "width": 480,
+            "height": 720
+          },
+          {
+            "src": "/images/processed/hangat/6082434519282684812-2-960.avif",
+            "width": 960,
+            "height": 1440
+          },
+          {
+            "src": "/images/processed/hangat/6082434519282684812-2-1079.avif",
+            "width": 1079,
+            "height": 1618
+          }
+        ],
+        "webp": [
+          {
+            "src": "/images/processed/hangat/6082434519282684812-2-480.webp",
+            "width": 480,
+            "height": 720
+          },
+          {
+            "src": "/images/processed/hangat/6082434519282684812-2-960.webp",
+            "width": 960,
+            "height": 1440
+          },
+          {
+            "src": "/images/processed/hangat/6082434519282684812-2-1079.webp",
+            "width": 1079,
+            "height": 1618
+          }
+        ]
+      }
+    },
+    "6082434519282684816-2.jpg": {
+      "width": 1184,
+      "height": 1776,
+      "placeholder": "data:image/webp;base64,UklGRogAAABXRUJQVlA4IHwAAABQBQCdASoYACQAPwF0slOrJqSipWsxYCAJYwDPoGjfiVaFh9IEd2Jc4K73pKvP0udsgbAA/vrnDc+3exZSlqINDt4StPWR1PoiCZN042Et9vss9PwDwv2OvmTIKUYMc8bP9UT7oNndSY6eMkqDCBZeRs1IMwg2FpqwAAAA",
+      "exif": {
+        "camera": null,
+        "lens": null,
+        "focalLength": null,
+        "aperture": null,
+        "shutter": null,
+        "iso": null,
+        "date": "2026-11-30"
+      },
+      "variants": {
+        "avif": [
+          {
+            "src": "/images/processed/hangat/6082434519282684816-2-480.avif",
+            "width": 480,
+            "height": 720
+          },
+          {
+            "src": "/images/processed/hangat/6082434519282684816-2-960.avif",
+            "width": 960,
+            "height": 1440
+          },
+          {
+            "src": "/images/processed/hangat/6082434519282684816-2-1184.avif",
+            "width": 1184,
+            "height": 1776
+          }
+        ],
+        "webp": [
+          {
+            "src": "/images/processed/hangat/6082434519282684816-2-480.webp",
+            "width": 480,
+            "height": 720
+          },
+          {
+            "src": "/images/processed/hangat/6082434519282684816-2-960.webp",
+            "width": 960,
+            "height": 1440
+          },
+          {
+            "src": "/images/processed/hangat/6082434519282684816-2-1184.webp",
+            "width": 1184,
+            "height": 1776
+          }
+        ]
+      }
+    },
+    "6082434519282684794-2.jpg": {
+      "width": 1047,
+      "height": 1570,
+      "placeholder": "data:image/webp;base64,UklGRroAAABXRUJQVlA4IK4AAABwBQCdASoYACQAPwForlCrJaQisBqoAWAgCWMAyrQUztbEDTGZvgRkGZwAlwpUKPFE0MgAAPa+IvTpPXm9APiu7fhP0f4Sp0y6TMsSi9aWMqqx4d8ZfEjGmw1B9y7hPlCVRFWZA7QOpICWiJIUxQfEXbtxUutQB0JkcCx+suUGUfwtAs50nwAlVy3rYT4abOPUggbbi6Km908g7rbQlV6vuko3d702QaWU9qhkAAA=",
+      "exif": {
+        "camera": null,
+        "lens": null,
+        "focalLength": null,
+        "aperture": null,
+        "shutter": null,
+        "iso": null,
+        "date": "2026-11-30"
+      },
+      "variants": {
+        "avif": [
+          {
+            "src": "/images/processed/tenang/6082434519282684794-2-480.avif",
+            "width": 480,
+            "height": 720
+          },
+          {
+            "src": "/images/processed/tenang/6082434519282684794-2-960.avif",
+            "width": 960,
+            "height": 1440
+          },
+          {
+            "src": "/images/processed/tenang/6082434519282684794-2-1047.avif",
+            "width": 1047,
+            "height": 1570
+          }
+        ],
+        "webp": [
+          {
+            "src": "/images/processed/tenang/6082434519282684794-2-480.webp",
+            "width": 480,
+            "height": 720
+          },
+          {
+            "src": "/images/processed/tenang/6082434519282684794-2-960.webp",
+            "width": 960,
+            "height": 1440
+          },
+          {
+            "src": "/images/processed/tenang/6082434519282684794-2-1047.webp",
+            "width": 1047,
+            "height": 1570
+          }
+        ]
+      }
+    },
+    "6082434519282684796-2.jpg": {
+      "width": 966,
+      "height": 1449,
+      "placeholder": "data:image/webp;base64,UklGRqgAAABXRUJQVlA4IJwAAABwBQCdASoYACQAPvFoqE6ppiQiNVv4ATAeCWUAyy8ugbF8GJ08fQPCo9MXvWEHYQGol9QAAP6IMpleTPipbs9zhnIKXdId2ugGPVZYZ3vdtXGAj7l4X3WPYSo95bVrkTZJjSi59fBT7MECHyIA/icd4STlk+Yfr6utlBg0V/uIMgfFuA0XV6hI1JJnAxi6rCCxy++fHwtN2sdgAAA=",
+      "exif": {
+        "camera": null,
+        "lens": null,
+        "focalLength": null,
+        "aperture": null,
+        "shutter": null,
+        "iso": null,
+        "date": "2026-11-30"
+      },
+      "variants": {
+        "avif": [
+          {
+            "src": "/images/processed/tenang/6082434519282684796-2-480.avif",
+            "width": 480,
+            "height": 720
+          },
+          {
+            "src": "/images/processed/tenang/6082434519282684796-2-960.avif",
+            "width": 960,
+            "height": 1440
+          },
+          {
+            "src": "/images/processed/tenang/6082434519282684796-2-966.avif",
+            "width": 966,
+            "height": 1449
+          }
+        ],
+        "webp": [
+          {
+            "src": "/images/processed/tenang/6082434519282684796-2-480.webp",
+            "width": 480,
+            "height": 720
+          },
+          {
+            "src": "/images/processed/tenang/6082434519282684796-2-960.webp",
+            "width": 960,
+            "height": 1440
+          },
+          {
+            "src": "/images/processed/tenang/6082434519282684796-2-966.webp",
+            "width": 966,
+            "height": 1449
+          }
+        ]
+      }
+    },
+    "6082434519282684797-2.jpg": {
+      "width": 1184,
+      "height": 1776,
+      "placeholder": "data:image/webp;base64,UklGRqwAAABXRUJQVlA4IKAAAADwBACdASoYACQAPwF2slOrJySkJWsxYCAJZQDOsAlPPYoVrfWUWw634vD7tEc9IRgA/oiUc9PVb/qgBdn2aQp0PoeXvJvP9EU+a2h5J+a7dUwt/IJcB+r6T2NttIoEimdTRCQJxKgFNUYQmBy96N/QRZfulz3zFTIjIQK8le5Lq7y/SjU66WqF1WIOcaQIZeLuUEtPBXp1F5Us1DKAAAAA",
+      "exif": {
+        "camera": null,
+        "lens": null,
+        "focalLength": null,
+        "aperture": null,
+        "shutter": null,
+        "iso": null,
+        "date": "2026-11-30"
+      },
+      "variants": {
+        "avif": [
+          {
+            "src": "/images/processed/tenang/6082434519282684797-2-480.avif",
+            "width": 480,
+            "height": 720
+          },
+          {
+            "src": "/images/processed/tenang/6082434519282684797-2-960.avif",
+            "width": 960,
+            "height": 1440
+          },
+          {
+            "src": "/images/processed/tenang/6082434519282684797-2-1184.avif",
+            "width": 1184,
+            "height": 1776
+          }
+        ],
+        "webp": [
+          {
+            "src": "/images/processed/tenang/6082434519282684797-2-480.webp",
+            "width": 480,
+            "height": 720
+          },
+          {
+            "src": "/images/processed/tenang/6082434519282684797-2-960.webp",
+            "width": 960,
+            "height": 1440
+          },
+          {
+            "src": "/images/processed/tenang/6082434519282684797-2-1184.webp",
+            "width": 1184,
+            "height": 1776
+          }
+        ]
+      }
+    },
+    "6082434519282684802-2.jpg": {
+      "width": 1010,
+      "height": 1515,
+      "placeholder": "data:image/webp;base64,UklGRgIBAABXRUJQVlA4IPYAAAAQBgCdASoYACQAPwFysFIrJqSipWzJYCAJQBZZhtKiQqPKiIcCJERn1+Syu1C81SYhwkkMY1d4oAAA/uwH8X9n6QDbffkPvkE7GzKTEZHFenctq+hRQiOn0ghrQFjob8WjonSv79Q1zMf9qP067hE0TuEEH+PJvLLEIJb56niGq0nE6I7udrpCcFacnEhn8WpujQm6mSHn/U4ZbloRNSmJKNq+AhAEGgwomlslc7Q/c7Gl/Ugy1nhPz0OD+85XbWLKfT+e4oDYG7hJvOk7++JUh5rTNe+iBfzioYyT96Xm/q7aeeLd5elXo+NKDg9NfHpH6cMyAAA=",
+      "exif": {
+        "camera": null,
+        "lens": null,
+        "focalLength": null,
+        "aperture": null,
+        "shutter": null,
+        "iso": null,
+        "date": "2026-11-30"
+      },
+      "variants": {
+        "avif": [
+          {
+            "src": "/images/processed/tenang/6082434519282684802-2-480.avif",
+            "width": 480,
+            "height": 720
+          },
+          {
+            "src": "/images/processed/tenang/6082434519282684802-2-960.avif",
+            "width": 960,
+            "height": 1440
+          },
+          {
+            "src": "/images/processed/tenang/6082434519282684802-2-1010.avif",
+            "width": 1010,
+            "height": 1515
+          }
+        ],
+        "webp": [
+          {
+            "src": "/images/processed/tenang/6082434519282684802-2-480.webp",
+            "width": 480,
+            "height": 720
+          },
+          {
+            "src": "/images/processed/tenang/6082434519282684802-2-960.webp",
+            "width": 960,
+            "height": 1440
+          },
+          {
+            "src": "/images/processed/tenang/6082434519282684802-2-1010.webp",
+            "width": 1010,
+            "height": 1515
+          }
+        ]
+      }
+    },
+    "6082434519282684803-2.jpg": {
+      "width": 1184,
+      "height": 1776,
+      "placeholder": "data:image/webp;base64,UklGRroAAABXRUJQVlA4IK4AAABwBQCdASoYACQAPwFwr1GrJiQisBVYAWAgCWQAp0ewARspTzmO9R+QvMdZZvvo4GzqS2pAAP7ynfuRDGq/m0NaPvttkjKRLbYNZijAdgG3MrekxPWh+Dlgu921V6pQVg42EiyMA2d9Dz8UQkghvC9IQbtKsHebhV3fqm/YbIFbjw8MrTiQVhi9uX11Vuwrr5YpNuREy7Z449Co9bcTbWM1aVnNnW17NaT6UlXgAAA=",
+      "exif": {
+        "camera": null,
+        "lens": null,
+        "focalLength": null,
+        "aperture": null,
+        "shutter": null,
+        "iso": null,
+        "date": "2026-11-30"
+      },
+      "variants": {
+        "avif": [
+          {
+            "src": "/images/processed/tenang/6082434519282684803-2-480.avif",
+            "width": 480,
+            "height": 720
+          },
+          {
+            "src": "/images/processed/tenang/6082434519282684803-2-960.avif",
+            "width": 960,
+            "height": 1440
+          },
+          {
+            "src": "/images/processed/tenang/6082434519282684803-2-1184.avif",
+            "width": 1184,
+            "height": 1776
+          }
+        ],
+        "webp": [
+          {
+            "src": "/images/processed/tenang/6082434519282684803-2-480.webp",
+            "width": 480,
+            "height": 720
+          },
+          {
+            "src": "/images/processed/tenang/6082434519282684803-2-960.webp",
+            "width": 960,
+            "height": 1440
+          },
+          {
+            "src": "/images/processed/tenang/6082434519282684803-2-1184.webp",
+            "width": 1184,
+            "height": 1776
+          }
+        ]
+      }
+    },
+    "6082434519282684808-2.jpg": {
+      "width": 1150,
+      "height": 1725,
+      "placeholder": "data:image/webp;base64,UklGRpYAAABXRUJQVlA4IIoAAACwBACdASoYACQAPvVgq06qpSQiNVv4AVAeiWMAwoAhYAG9XGCYaUFJpYdtPlAAAP7udeZ+OEUkPyuRoSHtZnEIdG7c9gujuriyi9ZEwpO/aAmYlEDRa9k8kT9BoXEDMTjOAbwSYJIoSKYWSPnO+2VMQPyNYxWgkVzmMmpoSBaO6O3TICGRNRKtAAA=",
+      "exif": {
+        "camera": null,
+        "lens": null,
+        "focalLength": null,
+        "aperture": null,
+        "shutter": null,
+        "iso": null,
+        "date": "2026-11-30"
+      },
+      "variants": {
+        "avif": [
+          {
+            "src": "/images/processed/tenang/6082434519282684808-2-480.avif",
+            "width": 480,
+            "height": 720
+          },
+          {
+            "src": "/images/processed/tenang/6082434519282684808-2-960.avif",
+            "width": 960,
+            "height": 1440
+          },
+          {
+            "src": "/images/processed/tenang/6082434519282684808-2-1150.avif",
+            "width": 1150,
+            "height": 1725
+          }
+        ],
+        "webp": [
+          {
+            "src": "/images/processed/tenang/6082434519282684808-2-480.webp",
+            "width": 480,
+            "height": 720
+          },
+          {
+            "src": "/images/processed/tenang/6082434519282684808-2-960.webp",
+            "width": 960,
+            "height": 1440
+          },
+          {
+            "src": "/images/processed/tenang/6082434519282684808-2-1150.webp",
+            "width": 1150,
+            "height": 1725
+          }
+        ]
+      }
+    },
+    "6082434519282684824-2.jpg": {
+      "width": 1184,
+      "height": 1776,
+      "placeholder": "data:image/webp;base64,UklGRnYAAABXRUJQVlA4IGoAAAAwBACdASoYACQAPwFyslOrJiSiqrgIAWAgCWcAyUwKHOo4IxmtIAKb6wAA/uTZfVwOLJ2O7QwYyMHvEd4v00GYha3+XvCBouCDNThadUlIIO5L6zzlvc9ciBfGCWC14bwBCck9igFzV6AA",
+      "exif": {
+        "camera": null,
+        "lens": null,
+        "focalLength": null,
+        "aperture": null,
+        "shutter": null,
+        "iso": null,
+        "date": "2026-11-30"
+      },
+      "variants": {
+        "avif": [
+          {
+            "src": "/images/processed/gelisah/6082434519282684824-2-480.avif",
+            "width": 480,
+            "height": 720
+          },
+          {
+            "src": "/images/processed/gelisah/6082434519282684824-2-960.avif",
+            "width": 960,
+            "height": 1440
+          },
+          {
+            "src": "/images/processed/gelisah/6082434519282684824-2-1184.avif",
+            "width": 1184,
+            "height": 1776
+          }
+        ],
+        "webp": [
+          {
+            "src": "/images/processed/gelisah/6082434519282684824-2-480.webp",
+            "width": 480,
+            "height": 720
+          },
+          {
+            "src": "/images/processed/gelisah/6082434519282684824-2-960.webp",
+            "width": 960,
+            "height": 1440
+          },
+          {
+            "src": "/images/processed/gelisah/6082434519282684824-2-1184.webp",
+            "width": 1184,
+            "height": 1776
+          }
+        ]
+      }
+    },
+    "6082434519282684826-2.jpg": {
+      "width": 1184,
+      "height": 1776,
+      "placeholder": "data:image/webp;base64,UklGRrQAAABXRUJQVlA4IKgAAADQBACdASoYACQAPwF2slOrJySipWsxYCAJYwDGBAlOy+iouFyq+n/JZMLNMnogAAD+6PtxMduYBGORfbidjYbq3XtPm7Lqr2jkREfYjNKPBcgwxNzXuR+7KyULGyUxCfme/v2FuKZBdA2ABGKo/GEHXJUQUV/hCDZ4gx7L3KoRYVQ7+OhqrfIphlJ/6JiuLiKrq3Q0PrXyihV1EiDvRnBVgaR0IgLQAAA=",
+      "exif": {
+        "camera": null,
+        "lens": null,
+        "focalLength": null,
+        "aperture": null,
+        "shutter": null,
+        "iso": null,
+        "date": "2026-11-30"
+      },
+      "variants": {
+        "avif": [
+          {
+            "src": "/images/processed/gelisah/6082434519282684826-2-480.avif",
+            "width": 480,
+            "height": 720
+          },
+          {
+            "src": "/images/processed/gelisah/6082434519282684826-2-960.avif",
+            "width": 960,
+            "height": 1440
+          },
+          {
+            "src": "/images/processed/gelisah/6082434519282684826-2-1184.avif",
+            "width": 1184,
+            "height": 1776
+          }
+        ],
+        "webp": [
+          {
+            "src": "/images/processed/gelisah/6082434519282684826-2-480.webp",
+            "width": 480,
+            "height": 720
+          },
+          {
+            "src": "/images/processed/gelisah/6082434519282684826-2-960.webp",
+            "width": 960,
+            "height": 1440
+          },
+          {
+            "src": "/images/processed/gelisah/6082434519282684826-2-1184.webp",
+            "width": 1184,
+            "height": 1776
+          }
+        ]
+      }
+    },
+    "6082434519282684828-2.jpg": {
+      "width": 794,
+      "height": 1191,
+      "placeholder": "data:image/webp;base64,UklGRrQAAABXRUJQVlA4IKgAAAAQBQCdASoYACQAPvVgrk6qpSSiMBqtUVAeiUAZ37/8Fy16TSlw7F0QxfuSm8p7CXSwAP7yO2kbm0d7W9Mm7tjauXahZ8lPE3cAV0HCu7o0sBpUSHuIsAA1HGs2EIqmxSoAIK4FHxyFVuk8vGJHw+jOD4g5K0pXH9yO5Ug5+62f0sVQoK4VbWkY2bY1/QE7CI4CNFN4W5q5qxWnb+gXayEsOB4wLAaAAAA=",
+      "exif": {
+        "camera": null,
+        "lens": null,
+        "focalLength": null,
+        "aperture": null,
+        "shutter": null,
+        "iso": null,
+        "date": "2026-11-30"
+      },
+      "variants": {
+        "avif": [
+          {
+            "src": "/images/processed/gelisah/6082434519282684828-2-480.avif",
+            "width": 480,
+            "height": 720
+          },
+          {
+            "src": "/images/processed/gelisah/6082434519282684828-2-794.avif",
+            "width": 794,
+            "height": 1191
+          }
+        ],
+        "webp": [
+          {
+            "src": "/images/processed/gelisah/6082434519282684828-2-480.webp",
+            "width": 480,
+            "height": 720
+          },
+          {
+            "src": "/images/processed/gelisah/6082434519282684828-2-794.webp",
+            "width": 794,
+            "height": 1191
+          }
+        ]
+      }
+    },
+    "6082434519282684829-2.jpg": {
+      "width": 865,
+      "height": 1298,
+      "placeholder": "data:image/webp;base64,UklGRggBAABXRUJQVlA4IPwAAAAwBwCdASoYACQAPwFqrE8rJaQiNVQIAWAgCWQAuzOwh2I9eMJB9HzH+DwBqxUJPmpDy082RTYRWnIfra1y8OvWvAAA/vaDqdRCXPXLehuyMIHS9TqwBkjRhgXDDoDhXUoetMhkc0mTAucH0bx0Nj89V/7/0oZY7rJTn9k8c7JEapxSQIOY9w1EKT+U/EsGrLN6NJlFbBj8MOQlzESKEWZTJQHFGAYofyk/ZuxdP2VOcERYUfpr5DwwMpihmMgZBN3oxrGhWDtmnW8HdIJogC0liFKkrAZxGqpHgSTan6A/bVljT72RohJddeacdTyJFPybL5vRlWCfp5yAAAA=",
+      "exif": {
+        "camera": null,
+        "lens": null,
+        "focalLength": null,
+        "aperture": null,
+        "shutter": null,
+        "iso": null,
+        "date": "2026-11-30"
+      },
+      "variants": {
+        "avif": [
+          {
+            "src": "/images/processed/gelisah/6082434519282684829-2-480.avif",
+            "width": 480,
+            "height": 720
+          },
+          {
+            "src": "/images/processed/gelisah/6082434519282684829-2-865.avif",
+            "width": 865,
+            "height": 1298
+          }
+        ],
+        "webp": [
+          {
+            "src": "/images/processed/gelisah/6082434519282684829-2-480.webp",
+            "width": 480,
+            "height": 720
+          },
+          {
+            "src": "/images/processed/gelisah/6082434519282684829-2-865.webp",
+            "width": 865,
+            "height": 1298
+          }
+        ]
+      }
+    },
+    "6082434519282684830-2.jpg": {
+      "width": 1022,
+      "height": 1532,
+      "placeholder": "data:image/webp;base64,UklGRuIAAABXRUJQVlA4INYAAABQBwCdASoYACQAPwFur1CrJiQipW5hYCAJYwDMi0973+qE0REw9wRDEb87HW8BhiECSqSt6tjUAt1e2gpAdvWnQZYAAP71aCORI8+wuNjd1XyVNVJAEtaQipbURSQvRciZmhqXBqLA9pbT9zG/M7au6z2t459hPG2zC1E+LeHrzZJNfFgteFWmbp1Ur+HT2L/PN4hsD194MEboowCzhsYgbJlx/S4Pvng/o0JICGgBNsPMFHnaJSd3c1WYzqlBJk9WQsogtn1XiZz5VGzXknN4zJJIQAAA",
+      "exif": {
+        "camera": null,
+        "lens": null,
+        "focalLength": null,
+        "aperture": null,
+        "shutter": null,
+        "iso": null,
+        "date": "2026-11-30"
+      },
+      "variants": {
+        "avif": [
+          {
+            "src": "/images/processed/gelisah/6082434519282684830-2-480.avif",
+            "width": 480,
+            "height": 720
+          },
+          {
+            "src": "/images/processed/gelisah/6082434519282684830-2-960.avif",
+            "width": 960,
+            "height": 1439
+          },
+          {
+            "src": "/images/processed/gelisah/6082434519282684830-2-1022.avif",
+            "width": 1022,
+            "height": 1532
+          }
+        ],
+        "webp": [
+          {
+            "src": "/images/processed/gelisah/6082434519282684830-2-480.webp",
+            "width": 480,
+            "height": 720
+          },
+          {
+            "src": "/images/processed/gelisah/6082434519282684830-2-960.webp",
+            "width": 960,
+            "height": 1439
+          },
+          {
+            "src": "/images/processed/gelisah/6082434519282684830-2-1022.webp",
+            "width": 1022,
+            "height": 1532
+          }
+        ]
+      }
+    },
+    "6082434519282684832-2.jpg": {
+      "width": 1184,
+      "height": 1776,
+      "placeholder": "data:image/webp;base64,UklGRuAAAABXRUJQVlA4INQAAABwBQCdASoYACQAPwF0sVOrJqQipWsxYCAJZwDNwCtcVxc7vfdBuvzpagRIolYQww6dB0oAAP72k+Y8LIBtLqxEvF+SdDvYr3mdx+LmjYcgC77RonYZGkr4WyMFFQYHsggA4oahuZM66WpD91druczSC9QBr1urDG0ZZP8XYPFajTPmSZ/N3omN+REWNTKIeSVZRr9aRTA6WzwoWsVTuJ6/4iuUyPPVW7/oaSm08DJYgTfXvR9WN3+mHRscCKqiWASE/4orKr8O/bmoi2BuBCCcougAAA==",
+      "exif": {
+        "camera": null,
+        "lens": null,
+        "focalLength": null,
+        "aperture": null,
+        "shutter": null,
+        "iso": null,
+        "date": "2026-11-30"
+      },
+      "variants": {
+        "avif": [
+          {
+            "src": "/images/processed/gelisah/6082434519282684832-2-480.avif",
+            "width": 480,
+            "height": 720
+          },
+          {
+            "src": "/images/processed/gelisah/6082434519282684832-2-960.avif",
+            "width": 960,
+            "height": 1440
+          },
+          {
+            "src": "/images/processed/gelisah/6082434519282684832-2-1184.avif",
+            "width": 1184,
+            "height": 1776
+          }
+        ],
+        "webp": [
+          {
+            "src": "/images/processed/gelisah/6082434519282684832-2-480.webp",
+            "width": 480,
+            "height": 720
+          },
+          {
+            "src": "/images/processed/gelisah/6082434519282684832-2-960.webp",
+            "width": 960,
+            "height": 1440
+          },
+          {
+            "src": "/images/processed/gelisah/6082434519282684832-2-1184.webp",
+            "width": 1184,
+            "height": 1776
+          }
+        ]
+      }
+    },
+    "6082434519282684834-2.jpg": {
+      "width": 1007,
+      "height": 1511,
+      "placeholder": "data:image/webp;base64,UklGRsAAAABXRUJQVlA4ILQAAAAwBgCdASoYACQAPvlur06qpySiMBqqqVAfCWMAuwAWbXzCUs221dEK98fdFD7AUjCy23DdhJquSpkwAP7qZkYv7sXRHeqCs6Ijj4NdpzPz+SsqPUx9GL1ejrLVS4eXDs/kaSp+2uR1UdXDa+8ncUh08S14AH+O6gJ9zASoj9L8QmIJXrOVqH8xTVlUmOl9ODmwu5K0FeK7bobeebKFuQL8veKYH3iet0mT1ftLb9yQTgcAAAA=",
+      "exif": {
+        "camera": null,
+        "lens": null,
+        "focalLength": null,
+        "aperture": null,
+        "shutter": null,
+        "iso": null,
+        "date": "2026-11-30"
+      },
+      "variants": {
+        "avif": [
+          {
+            "src": "/images/processed/jenaka/6082434519282684834-2-480.avif",
+            "width": 480,
+            "height": 720
+          },
+          {
+            "src": "/images/processed/jenaka/6082434519282684834-2-960.avif",
+            "width": 960,
+            "height": 1440
+          },
+          {
+            "src": "/images/processed/jenaka/6082434519282684834-2-1007.avif",
+            "width": 1007,
+            "height": 1511
+          }
+        ],
+        "webp": [
+          {
+            "src": "/images/processed/jenaka/6082434519282684834-2-480.webp",
+            "width": 480,
+            "height": 720
+          },
+          {
+            "src": "/images/processed/jenaka/6082434519282684834-2-960.webp",
+            "width": 960,
+            "height": 1440
+          },
+          {
+            "src": "/images/processed/jenaka/6082434519282684834-2-1007.webp",
+            "width": 1007,
+            "height": 1511
+          }
+        ]
+      }
+    },
+    "6082434519282684836-2.jpg": {
+      "width": 1048,
+      "height": 1572,
+      "placeholder": "data:image/webp;base64,UklGRtQAAABXRUJQVlA4IMgAAACwBQCdASoYACQAPwFkr06rJSSiMBqqqWAgCWIAxzASDfm5dxszy9L7kduC/jU1UgcXuif8PwAA/fzitp9uTsP8GTLbPW4dQjIdd8efPHNqaSP7Pg5CpaH/yFwqQoNUQXVUs/0EWK2NKxGqx02o6lYQMs/lj1iq4SDpKVpOx8t2kLCgShZU2jxzZCdEHIyoYBlfs5AZoAutc0J7+Pm2kxvdEWPv4WIdSCIklLNJOZMx7ZWaEgyZafje1Kc8C/bhV4BxnEaizQAAAA==",
+      "exif": {
+        "camera": null,
+        "lens": null,
+        "focalLength": null,
+        "aperture": null,
+        "shutter": null,
+        "iso": null,
+        "date": "2026-11-30"
+      },
+      "variants": {
+        "avif": [
+          {
+            "src": "/images/processed/jenaka/6082434519282684836-2-480.avif",
+            "width": 480,
+            "height": 720
+          },
+          {
+            "src": "/images/processed/jenaka/6082434519282684836-2-960.avif",
+            "width": 960,
+            "height": 1440
+          },
+          {
+            "src": "/images/processed/jenaka/6082434519282684836-2-1048.avif",
+            "width": 1048,
+            "height": 1572
+          }
+        ],
+        "webp": [
+          {
+            "src": "/images/processed/jenaka/6082434519282684836-2-480.webp",
+            "width": 480,
+            "height": 720
+          },
+          {
+            "src": "/images/processed/jenaka/6082434519282684836-2-960.webp",
+            "width": 960,
+            "height": 1440
+          },
+          {
+            "src": "/images/processed/jenaka/6082434519282684836-2-1048.webp",
+            "width": 1048,
+            "height": 1572
+          }
+        ]
+      }
+    },
+    "6082434519282684837-2.jpg": {
+      "width": 1415,
+      "height": 943,
+      "placeholder": "data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAAAQBACdASoYABAAPwFqrU8rJiQiMAgBYCAJZwAAXGZJfOII1EByccbeQAD+i80Nd/0kWtM5FZL+X5kKPWgcriBsG12tQ7D6O206LafKUVFCCG20R2G22KSz5p/JfHwlzcLVoGQgAAA=",
+      "exif": {
+        "camera": null,
+        "lens": null,
+        "focalLength": null,
+        "aperture": null,
+        "shutter": null,
+        "iso": null,
+        "date": "2026-11-30"
+      },
+      "variants": {
+        "avif": [
+          {
+            "src": "/images/processed/jenaka/6082434519282684837-2-480.avif",
+            "width": 480,
+            "height": 320
+          },
+          {
+            "src": "/images/processed/jenaka/6082434519282684837-2-960.avif",
+            "width": 960,
+            "height": 640
+          },
+          {
+            "src": "/images/processed/jenaka/6082434519282684837-2-1415.avif",
+            "width": 1415,
+            "height": 943
+          }
+        ],
+        "webp": [
+          {
+            "src": "/images/processed/jenaka/6082434519282684837-2-480.webp",
+            "width": 480,
+            "height": 320
+          },
+          {
+            "src": "/images/processed/jenaka/6082434519282684837-2-960.webp",
+            "width": 960,
+            "height": 640
+          },
+          {
+            "src": "/images/processed/jenaka/6082434519282684837-2-1415.webp",
+            "width": 1415,
+            "height": 943
+          }
+        ]
+      }
+    },
+    "6082434519282684838-2.jpg": {
+      "width": 1126,
+      "height": 1689,
+      "placeholder": "data:image/webp;base64,UklGRtAAAABXRUJQVlA4IMQAAADwBQCdASoYACQAPwFsrU+rJiQiKqwBYCAJZQDBzBZuM4IWQ+30f3B2vrcQESrmnmsMtFjXo33EaAD+0wFSX9n96NvsGlTt3Cd6irJdgm/LgDkaoEAiw6U7ssuZJ4itJB7NSAkoaQ2PNP+UNBBRBBXhL5E7TNzQnEw6jw2qQC1MIrHr0OMS5P+/r0knqbdSOMKQhgwMqAP9l3CmWsh3sqn7fLGGjrWV14U8Sd/S+3NPkABwyZ7JYDeIvYKUgc1zfnmhJgAA",
+      "exif": {
+        "camera": null,
+        "lens": null,
+        "focalLength": null,
+        "aperture": null,
+        "shutter": null,
+        "iso": null,
+        "date": "2026-11-30"
+      },
+      "variants": {
+        "avif": [
+          {
+            "src": "/images/processed/jenaka/6082434519282684838-2-480.avif",
+            "width": 480,
+            "height": 720
+          },
+          {
+            "src": "/images/processed/jenaka/6082434519282684838-2-960.avif",
+            "width": 960,
+            "height": 1440
+          },
+          {
+            "src": "/images/processed/jenaka/6082434519282684838-2-1126.avif",
+            "width": 1126,
+            "height": 1689
+          }
+        ],
+        "webp": [
+          {
+            "src": "/images/processed/jenaka/6082434519282684838-2-480.webp",
+            "width": 480,
+            "height": 720
+          },
+          {
+            "src": "/images/processed/jenaka/6082434519282684838-2-960.webp",
+            "width": 960,
+            "height": 1440
+          },
+          {
+            "src": "/images/processed/jenaka/6082434519282684838-2-1126.webp",
+            "width": 1126,
+            "height": 1689
+          }
+        ]
+      }
+    },
+    "6082434519282684840-2.jpg": {
+      "width": 913,
+      "height": 1369,
+      "placeholder": "data:image/webp;base64,UklGRuYAAABXRUJQVlA4INoAAADwBQCdASoYACQAPwFmq1CrJSOisBVdUWAgCUAXYAXLlnldnsmUGCo7kYK1S2YjE3p/xBX8anGS4AD+7T5w3yJxCjBZz6KTCOAcgAT8At7pExRzWPwAZnULmKvjFzv3IehnVNP3uAbGpDVQy2ARaqsAkD+onAroiPOgJqU0WpMdGQBn+mJwQiE5rAEs0kx1fjS44rB5UuUUiFXN5dzef9cQO4y+oV05tQi+Ve2jbLWcldYOFID9xN827TlUUMvsYeHdlw03NP8+1le4Hv70WCOCW9xENnQ8shQAAA==",
+      "exif": {
+        "camera": null,
+        "lens": null,
+        "focalLength": null,
+        "aperture": null,
+        "shutter": null,
+        "iso": null,
+        "date": "2026-11-30"
+      },
+      "variants": {
+        "avif": [
+          {
+            "src": "/images/processed/jenaka/6082434519282684840-2-480.avif",
+            "width": 480,
+            "height": 720
+          },
+          {
+            "src": "/images/processed/jenaka/6082434519282684840-2-913.avif",
+            "width": 913,
+            "height": 1369
+          }
+        ],
+        "webp": [
+          {
+            "src": "/images/processed/jenaka/6082434519282684840-2-480.webp",
+            "width": 480,
+            "height": 720
+          },
+          {
+            "src": "/images/processed/jenaka/6082434519282684840-2-913.webp",
+            "width": 913,
+            "height": 1369
+          }
+        ]
+      }
+    },
+    "6082434519282684841-2.jpg": {
+      "width": 1184,
+      "height": 1776,
+      "placeholder": "data:image/webp;base64,UklGRrgAAABXRUJQVlA4IKwAAAAQBQCdASoYACQAPv1kqk6rJSOiNVgIAWAfiWUAznQWXR2vJme5QqGC9TEH12jwSLwAAP6LEuUAAmS28R/IhSqH8TckpJCPux6cy1drxZ8ohL5hg0KGxd9PWun58UsG7+MDQPRZAV9xVUYjPq/xw6Z8DzMdx32NZnzYjctfqwOHkVSHhbokJlr81VtSArOCR4O5igcR56ulQd0wR9DK+UsrzjETsinVH0juAAAA",
+      "exif": {
+        "camera": null,
+        "lens": null,
+        "focalLength": null,
+        "aperture": null,
+        "shutter": null,
+        "iso": null,
+        "date": "2026-11-30"
+      },
+      "variants": {
+        "avif": [
+          {
+            "src": "/images/processed/jenaka/6082434519282684841-2-480.avif",
+            "width": 480,
+            "height": 720
+          },
+          {
+            "src": "/images/processed/jenaka/6082434519282684841-2-960.avif",
+            "width": 960,
+            "height": 1440
+          },
+          {
+            "src": "/images/processed/jenaka/6082434519282684841-2-1184.avif",
+            "width": 1184,
+            "height": 1776
+          }
+        ],
+        "webp": [
+          {
+            "src": "/images/processed/jenaka/6082434519282684841-2-480.webp",
+            "width": 480,
+            "height": 720
+          },
+          {
+            "src": "/images/processed/jenaka/6082434519282684841-2-960.webp",
+            "width": 960,
+            "height": 1440
+          },
+          {
+            "src": "/images/processed/jenaka/6082434519282684841-2-1184.webp",
+            "width": 1184,
+            "height": 1776
+          }
+        ]
+      }
+    }
+  }
+}

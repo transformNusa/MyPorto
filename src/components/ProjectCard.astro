@@ -1,0 +1,49 @@
+---
+import type { CollectionEntry } from "astro:content";
+
+interface Props {
+  project: CollectionEntry<"projects">;
+  index: number;
+}
+
+const { project, index } = Astro.props;
+const details = project.data;
+---
+
+<article class="project-card">
+  <div class="project-card__image">
+    {details.image ? (
+      <img src={details.image} alt={details.imageAlt} loading="lazy" decoding="async" />
+    ) : (
+      <div class="project-placeholder" aria-hidden="true" data-project-number={String(index + 1).padStart(2, "0")}>
+        <span class="project-placeholder__label mono">FIELD NOTE / {String(index + 1).padStart(2, "0")}</span>
+        <span class="project-placeholder__window">
+          <span class="project-placeholder__bar"></span>
+          <span class="project-placeholder__line"></span>
+          <span class="project-placeholder__line"></span>
+          <span class="project-placeholder__line"></span>
+          <span class="project-placeholder__cursor"></span>
+        </span>
+        <span class="project-placeholder__corner mono">{details.kind.toUpperCase()}</span>
+      </div>
+    )}
+  </div>
+  <div class="project-card__body">
+    <span class="eyebrow">{details.kind}</span>
+    <div class="project-card__heading">
+      <h2>{details.title}</h2>
+      <span class="project-card__role">{details.role}</span>
+    </div>
+    <p class="project-card__summary">{details.summary}</p>
+    {details.outcome && <p class="project-card__outcome"><span class="mono">OUTCOME /</span> {details.outcome}</p>}
+    <ul class="project-card__technologies" aria-label="Teknologi yang digunakan">
+      {details.technologies.map((technology) => <li>{technology}</li>)}
+    </ul>
+    {(details.demo || details.source) && (
+      <div class="project-card__links">
+        {details.demo && <a href={details.demo} target="_blank" rel="noreferrer">Buka demo ↗</a>}
+        {details.source && <a href={details.source} target="_blank" rel="noreferrer">Lihat source ↗</a>}
+      </div>
+    )}
+  </div>
+</article>

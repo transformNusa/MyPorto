@@ -1,0 +1,66 @@
+---
+import { getCollection } from "astro:content";
+import BaseLayout from "../layouts/BaseLayout.astro";
+import ProjectCard from "../components/ProjectCard.astro";
+
+const projects = (await getCollection("projects")).sort(
+  (first, second) => first.data.order - second.data.order,
+);
+const technologies = [...new Set(projects.flatMap((project) => project.data.technologies))];
+---
+
+<BaseLayout
+  title="Code"
+  description="Case study project programming: website, game, dan eksperimen digital."
+  world="positive"
+  active="code"
+>
+  <main id="main" class="code-page">
+    <div class="world-shell">
+      <header class="code-masthead">
+        <div class="code-masthead__meta mono">
+          <span>FIELD NOTES / DIGITAL</span>
+          <span>{String(projects.length).padStart(2, "0")} SELECTED PROJECTS</span>
+        </div>
+        <h1>Ide yang jadi <em>nyata.</em></h1>
+        <div class="code-masthead__intro">
+          <p>Website, game, dan eksperimen kecil yang kubangun dari rasa penasaran sampai benar-benar bisa dipakai.</p>
+          <p class="code-masthead__bridge">Setiap baris kode juga menyimpan <em>rasa.</em></p>
+          <a class="code-scroll-link mono" href="#selected-projects">PILIHAN PROJECT <span aria-hidden="true">↓</span></a>
+        </div>
+      </header>
+
+      <section class="code-projects" id="selected-projects" aria-labelledby="selected-title">
+        <div class="code-section-heading">
+          <span class="mono">01 / CASE STUDIES</span>
+          <h2 id="selected-title">Selected projects</h2>
+        </div>
+        <div class="project-list">
+          {projects.map((project, index) => <ProjectCard project={project} index={index} />)}
+        </div>
+      </section>
+
+      <section class="code-stack" aria-labelledby="stack-title">
+        <div class="code-section-heading">
+          <span class="mono">02 / TOOLBOX</span>
+          <h2 id="stack-title">Stack &amp; tools</h2>
+        </div>
+        <p>Tools yang muncul dalam project-project pilihan ini.</p>
+        <ul class="code-stack__list">
+          {technologies.map((technology, index) => (
+            <li>
+              <span class="mono">{String(index + 1).padStart(2, "0")}</span>
+              <span>{technology}</span>
+            </li>
+          ))}
+        </ul>
+      </section>
+
+      <section class="code-contact" aria-labelledby="code-contact-title">
+        <span class="mono">03 / NEXT COLLABORATION</span>
+        <h2 id="code-contact-title">Punya ide yang ingin dibangun?</h2>
+        <a href="/about/#contact">Mari ngobrol <span aria-hidden="true">↗</span></a>
+      </section>
+    </div>
+  </main>
+</BaseLayout>

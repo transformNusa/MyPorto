@@ -1,0 +1,64 @@
+---
+import "../styles/global.css";
+import { ClientRouter } from "astro:transitions";
+import { site } from "../data/site";
+
+interface Props {
+  title: string;
+  description: string;
+  world?: "negative" | "positive";
+  active?: "photography" | "code" | "about";
+  ogImage?: string;
+}
+
+const { title, description, world = "negative", active, ogImage = "/images/og-darkroom.svg" } = Astro.props;
+const canonical = Astro.site ? new URL(Astro.url.pathname, Astro.site).href : undefined;
+---
+
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content={world === "negative" ? "#0C0A09" : "#EDE6D6"} />
+    <meta name="description" content={description} />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={`${title} — ${site.displayName}`} />
+    <meta property="og:description" content={description} />
+    <meta property="og:image" content={new URL(ogImage, Astro.site).href} />
+    <meta name="twitter:card" content="summary_large_image" />
+    {canonical && <link rel="canonical" href={canonical} />}
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>{title} — {site.displayName}</title>
+    <ClientRouter />
+  </head>
+  <body data-world={world} class:list={[world === "positive" && "world-positive"]}>
+    <a class="skip-link" href="#main">Langsung ke isi</a>
+    <header class="site-header">
+      <a class="site-brand" href="/" aria-label={`${site.displayName}, halaman fotografi`}>
+        {site.displayName} <span class="accent">/</span> DARKROOM
+      </a>
+      <nav class="site-nav" aria-label="Navigasi utama">
+        <a href="/" aria-current={active === "photography" ? "page" : undefined}>Photography</a>
+        <a href="/code/" aria-current={active === "code" ? "page" : undefined}>Code</a>
+        <a href="/about/" aria-current={active === "about" ? "page" : undefined}>About</a>
+      </nav>
+    </header>
+
+    <div class="page-content">
+      <slot />
+    </div>
+
+    <footer class="site-footer">
+      <a class="site-footer__mark" href="/">{site.displayName}</a>
+      <div class="site-footer__links">
+        <a href="/about/">About / contact</a>
+        {site.socials.filter((social) => social.href).map((social) => (
+          <a href={social.href} target="_blank" rel="noreferrer">{social.label} ↗</a>
+        ))}
+        {site.email && <a href={`mailto:${site.email}`}>{site.email}</a>}
+      </div>
+      <span class="site-footer__meta">Film &amp; code · {new Date().getFullYear()}</span>
+    </footer>
+  </body>
+</html>

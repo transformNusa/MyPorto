@@ -1,0 +1,82 @@
+{
+  "order": 1,
+  "title": "Rindu",
+  "slug": "rindu",
+  "rasa": "Rindu",
+  "year": 2026,
+  "note": "Malam selalu menyisakan seseorang di ujung cahaya.",
+  "ambient": "rgb(88 78 96 / 12%)",
+  "photos": [
+    {
+      "file": "6082434519282684768-2.jpg",
+      "frame": "01A",
+      "alt": "Lampu lapak menyinari orang-orang yang berhenti di tepi jalan.",
+      "story": "Di bawah lampu yang sederhana, malam terasa seperti tempat singgah.",
+      "focus": {
+        "x": 0.5,
+        "y": 0.42
+      },
+      "favorite": true
+    },
+    {
+      "file": "6082434519282684771-2.jpg",
+      "frame": "01B",
+      "alt": "Keramaian pasar malam dengan lampu warna-warni.",
+      "story": "Warna-warna kecil berpendar, seperti riuh yang enggan lekas reda.",
+      "focus": {
+        "x": 0.5,
+        "y": 0.42
+      }
+    },
+    {
+      "file": "6082434519282684782-2.jpg",
+      "frame": "01C",
+      "alt": "Seorang penunggang kuda melintas di jalan pada malam hari.",
+      "story": "Di antara lampu dan kendaraan, seorang penunggang kuda melintas; kota sejenak memberi jalan.",
+      "focus": {
+        "x": 0.5,
+        "y": 0.42
+      }
+    },
+    {
+      "file": "6082434519282684788-2.jpg",
+      "frame": "01D",
+      "alt": "Orang-orang terlihat melalui kaca gedung.",
+      "story": "Di balik kaca, langkah-langkah lewat seperti kenangan yang tak sempat disapa.",
+      "focus": {
+        "x": 0.5,
+        "y": 0.42
+      }
+    },
+    {
+      "file": "6082434519282684789-2.jpg",
+      "frame": "01E",
+      "alt": "Dua orang berjalan menuruni tangga di ruang publik.",
+      "story": "Dua langkah menuruni tangga; cahaya menunggu di bawah.",
+      "focus": {
+        "x": 0.5,
+        "y": 0.42
+      }
+    },
+    {
+      "file": "6082434519282684790-2.jpg",
+      "frame": "01F",
+      "alt": "Seseorang berdiri di tangga di antara bangunan yang terang.",
+      "story": "Di antara lantai dan cahaya, ada jeda kecil sebelum perjalanan berlanjut.",
+      "focus": {
+        "x": 0.5,
+        "y": 0.42
+      }
+    },
+    {
+      "file": "6082434519282684792-2.jpg",
+      "frame": "01G",
+      "alt": "Pengunjung duduk di anak tangga ruang terbuka pada malam hari.",
+      "story": "Malam memberi tempat duduk bagi siapa saja yang ingin tinggal sebentar.",
+      "focus": {
+        "x": 0.5,
+        "y": 0.42
+      }
+    }
+  ]
+}

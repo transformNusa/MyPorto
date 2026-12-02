@@ -1,0 +1,49 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import { site } from "../data/site";
+
+const whatsappHref = `https://wa.me/62${site.whatsapp.replace(/^0/, "").replace(/\D/g, "")}`;
+---
+
+<BaseLayout
+  title="About"
+  description={`Tentang ${site.displayName}, programmer dan fotografer.`}
+  active="about"
+>
+  <main id="main" class="about-page world-shell">
+    <header class="about-page__heading">
+      <span class="mono">ABOUT / CONTACT</span>
+      <h1>Di balik <em>bingkai.</em></h1>
+    </header>
+
+    <section class="about-page__bio" aria-labelledby="about-bio-title">
+      <span class="mono">01 / SEDIKIT TENTANG AKU</span>
+      <div>
+        <h2 id="about-bio-title">{site.displayName}.</h2>
+        <p>{site.bio}</p>
+        <p class="about-page__role">{site.role}</p>
+        <ul class="about-page__skills" aria-label="Bidang yang dikerjakan">
+          {site.skills.map((skill) => <li>{skill}</li>)}
+        </ul>
+      </div>
+    </section>
+
+    <section class="about-page__contact" id="contact" aria-labelledby="contact-title">
+      <span class="mono">02 / KONTAK</span>
+      <div>
+        <h2 id="contact-title">Mau jadi bingkai berikutnya?</h2>
+        <p>Untuk ngobrol tentang project, kolaborasi, atau sesi portrait.</p>
+        <div class="about-page__contact-links">
+          {site.email && <a href={`mailto:${site.email}`}>{site.email} ↗</a>}
+          {site.secondaryEmail && <a href={`mailto:${site.secondaryEmail}`}>{site.secondaryEmail}</a>}
+          {site.whatsapp && <a href={whatsappHref} target="_blank" rel="noreferrer">WhatsApp {site.whatsapp} ↗</a>}
+          {site.socials.filter((social) => social.href).map((social) => (
+            <a href={social.href} target="_blank" rel="noreferrer">{social.label} ↗</a>
+          ))}
+        </div>
+      </div>
+    </section>
+  </main>
+</BaseLayout>
+
+

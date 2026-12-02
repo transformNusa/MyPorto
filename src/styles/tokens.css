@@ -1,0 +1,40 @@
+:root {
+  color-scheme: dark;
+  --accent: #ff3b1f;
+  --negative-bg: #0c0a09;
+  --negative-text: #ede6d6;
+  --negative-muted: #a9a295;
+  --negative-line: rgb(237 230 214 / 16%);
+  --positive-bg: #ede6d6;
+  --positive-text: #0c0a09;
+  --positive-muted: #6b665c;
+  --positive-line: rgb(12 10 9 / 16%);
+  --bg: var(--negative-bg);
+  --text: var(--negative-text);
+  --muted: var(--negative-muted);
+  --line: var(--negative-line);
+  --surface: #181513;
+  --time-tint: transparent;
+  --font-display: "Instrument Serif", Georgia, serif;
+  --font-mono: "JetBrains Mono", monospace;
+  --font-sans: "Inter", "Segoe UI", sans-serif;
+  --shell: 1440px;
+}
+
+body[data-world="negative"] {
+  --bg: var(--negative-bg);
+  --text: var(--negative-text);
+  --muted: var(--negative-muted);
+  --line: var(--negative-line);
+  --surface: #181513;
+  color-scheme: dark;
+}
+
+body[data-world="positive"] {
+  --bg: var(--positive-bg);
+  --text: var(--positive-text);
+  --muted: var(--positive-muted);
+  --line: var(--positive-line);
+  --surface: #e5ddcc;
+  color-scheme: light;
+}

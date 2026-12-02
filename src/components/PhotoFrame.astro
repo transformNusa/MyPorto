@@ -1,0 +1,102 @@
+---
+import type { CollectionEntry } from "astro:content";
+import photoManifestJson from "../generated/photo-manifest.json";
+
+type RollPhoto = CollectionEntry<"rolls">["data"]["photos"][number];
+
+interface PhotoAsset {
+  width: number;
+  height: number;
+  placeholder: string;
+  exif: Record<string, string | null>;
+  variants: {
+    avif: Array<{ src: string; width: number; height: number }>;
+    webp: Array<{ src: string; width: number; height: number }>;
+  };
+}
+
+interface Props {
+  photo: RollPhoto;
+  rasa: string;
+  position: number;
+  total: number;
+  layout?: "featured" | "sequence" | "contact";
+}
+
+const { photo, rasa, position, total, layout = "contact" } = Astro.props;
+const manifest = photoManifestJson as { photos: Record<string, PhotoAsset> };
+const asset = manifest.photos[photo.file];
+
+if (!asset) {
+  throw new Error(`Missing processed photo manifest entry for ${photo.file}`);
+}
+
+const src = asset.variants.webp.at(-1)?.src;
+const avifSrcset = asset.variants.avif.map((variant) => `${variant.src} ${variant.width}w`).join(", ");
+const webpSrcset = asset.variants.webp.map((variant) => `${variant.src} ${variant.width}w`).join(", ");
+const sizes = layout === "featured"
+  ? "(max-width: 700px) 100vw, 48vw"
+  : layout === "sequence"
+    ? "(max-width: 700px) 76vw, 34vw"
+    : "(max-width: 700px) 50vw, 25vw";
+const focusStyle = `--focus-x: ${photo.focus.x * 100}%; --focus-y: ${photo.focus.y * 100}%; object-position: ${photo.focus.x * 100}% ${photo.focus.y * 100}%`;
+---
+
+<figure
+  class:list={["portrait-frame", `portrait-frame--${layout}`, photo.favorite && "portrait-frame--favorite"]}
+  data-frame={photo.frame}
+  data-position={position}
+  data-total={total}
+  data-focus-x={photo.focus.x}
+  data-focus-y={photo.focus.y}
+>
+  <button
+    class="portrait-frame__open"
+    type="button"
+    data-gallery-photo
+    data-photo-src={src}
+    data-photo-alt={photo.alt}
+    data-photo-title={`${rasa} · ${photo.frame}`}
+    data-photo-story={photo.story}
+    data-photo-roll={rasa}
+    data-photo-frame={photo.frame}
+    data-photo-subject={photo.subject ?? ""}
+    data-photo-exif={JSON.stringify(asset.exif)}
+    data-photo-position={position}
+    data-photo-total={total}
+    data-focus-x={photo.focus.x}
+    data-focus-y={photo.focus.y}
+    aria-label={`Buka foto ${photo.frame}, rasa ${rasa}: ${photo.alt}`}
+  >
+    <span
+      class="portrait-frame__image"
+      style={`--photo-placeholder: url("${asset.placeholder}")`}
+    >
+      <picture>
+        <source type="image/avif" srcset={avifSrcset} sizes={sizes} />
+        <source type="image/webp" srcset={webpSrcset} sizes={sizes} />
+        <img
+          src={src}
+          alt={photo.alt}
+          width={asset.width}
+          height={asset.height}
+          loading={layout === "featured" ? "eager" : "lazy"}
+          fetchpriority={layout === "featured" && position === 1 ? "high" : "auto"}
+          decoding="async"
+          style={focusStyle}
+        />
+      </picture>
+    </span>
+  </button>
+  <figcaption class="portrait-frame__caption">
+    {photo.favorite && (
+      <svg class="portrait-frame__mark" viewBox="0 0 100 100" aria-hidden="true">
+        <path d="M17 51C18 27 38 14 62 18c22 3 35 17 33 37-2 23-22 34-46 31C27 84 15 69 17 51Z" />
+      </svg>
+    )}
+    <span class="portrait-frame__number mono">{photo.frame}</span>
+    <span class="portrait-frame__rasa mono">{rasa}</span>
+    {layout !== "featured" && <p class="portrait-frame__story">{photo.story}</p>}
+    {photo.subject && <span class="portrait-frame__subject mono">{photo.subject} · DENGAN IZIN</span>}
+  </figcaption>
+</figure>

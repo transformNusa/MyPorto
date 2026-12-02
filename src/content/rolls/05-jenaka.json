@@ -1,0 +1,72 @@
+{
+  "order": 5,
+  "title": "Jenaka",
+  "slug": "jenaka",
+  "rasa": "Jenaka",
+  "year": 2025,
+  "note": "Bola, langkah, dan tawa mengubah sore menjadi cerita.",
+  "ambient": "rgb(111 103 68 / 12%)",
+  "photos": [
+    {
+      "file": "6082434519282684834-2.jpg",
+      "frame": "05A",
+      "alt": "Pemain basket bermain di lapangan terbuka pada siang hari.",
+      "story": "Bola memantul, langkah mengejar; sore punya iramanya sendiri.",
+      "focus": {
+        "x": 0.5,
+        "y": 0.42
+      },
+      "favorite": true
+    },
+    {
+      "file": "6082434519282684836-2.jpg",
+      "frame": "05B",
+      "alt": "Perosotan dan ayunan berwarna di taman bermain.",
+      "story": "Warna-warna cerah menyimpan janji tentang satu putaran lagi.",
+      "focus": {
+        "x": 0.5,
+        "y": 0.42
+      }
+    },
+    {
+      "file": "6082434519282684837-2.jpg",
+      "frame": "05C",
+      "alt": "Jembatan kayu kecil membelah ruang hijau.",
+      "story": "Sebuah jalan kecil melintasi hijau, entah menuju mana.",
+      "focus": {
+        "x": 0.5,
+        "y": 0.42
+      }
+    },
+    {
+      "file": "6082434519282684838-2.jpg",
+      "frame": "05D",
+      "alt": "Seorang pemain mengarahkan bola ke ring di lapangan terbuka.",
+      "story": "Lengan terangkat, bola melayang; selebihnya biar sore yang menjawab.",
+      "focus": {
+        "x": 0.5,
+        "y": 0.42
+      }
+    },
+    {
+      "file": "6082434519282684840-2.jpg",
+      "frame": "05E",
+      "alt": "Bola basket melayang di atas lapangan dan pepohonan.",
+      "story": "Untuk sesaat, bola menjadi benda paling ringan di langit.",
+      "focus": {
+        "x": 0.5,
+        "y": 0.42
+      }
+    },
+    {
+      "file": "6082434519282684841-2.jpg",
+      "frame": "05F",
+      "alt": "Pemain basket berkumpul di lapangan menjelang sore.",
+      "story": "Permainan usai, tapi percakapan tampaknya belum.",
+      "focus": {
+        "x": 0.5,
+        "y": 0.42
+      }
+    }
+  ]
+}

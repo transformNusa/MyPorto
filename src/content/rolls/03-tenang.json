@@ -1,0 +1,72 @@
+{
+  "order": 3,
+  "title": "Tenang",
+  "slug": "tenang",
+  "rasa": "Tenang",
+  "year": 2025,
+  "note": "Ada tempat-tempat yang mengajari langkah untuk melambat.",
+  "ambient": "rgb(74 92 101 / 12%)",
+  "photos": [
+    {
+      "file": "6082434519282684794-2.jpg",
+      "frame": "03A",
+      "alt": "Seseorang melintas di tangga gedung yang diterangi lampu.",
+      "story": "Cahaya menuntun langkah tanpa perlu bertanya ke mana.",
+      "focus": {
+        "x": 0.5,
+        "y": 0.42
+      },
+      "favorite": true
+    },
+    {
+      "file": "6082434519282684796-2.jpg",
+      "frame": "03B",
+      "alt": "Tangga gelap diselingi garis-garis lampu kecil.",
+      "story": "Satu demi satu, cahaya menjaga jalan tetap terbaca.",
+      "focus": {
+        "x": 0.5,
+        "y": 0.42
+      }
+    },
+    {
+      "file": "6082434519282684797-2.jpg",
+      "frame": "03C",
+      "alt": "Pengunjung duduk di tepi tangga luar gedung.",
+      "story": "Di antara terang jendela, seseorang memilih diam sejenak.",
+      "focus": {
+        "x": 0.5,
+        "y": 0.42
+      }
+    },
+    {
+      "file": "6082434519282684802-2.jpg",
+      "frame": "03D",
+      "alt": "Tangga luar gedung mengarah ke ruang terbuka.",
+      "story": "Tangga ini tak tergesa mengantar siapa pun.",
+      "focus": {
+        "x": 0.5,
+        "y": 0.42
+      }
+    },
+    {
+      "file": "6082434519282684803-2.jpg",
+      "frame": "03E",
+      "alt": "Tulisan neon menyala di atas lantai gelap.",
+      "story": "Neon memantul pada lantai; malam menemukan warna yang lain.",
+      "focus": {
+        "x": 0.5,
+        "y": 0.42
+      }
+    },
+    {
+      "file": "6082434519282684808-2.jpg",
+      "frame": "03F",
+      "alt": "Restoran terlihat dari seberang jalan pada malam hari.",
+      "story": "Di seberang kaca, kehidupan terus berlangsung dengan suaranya sendiri.",
+      "focus": {
+        "x": 0.5,
+        "y": 0.42
+      }
+    }
+  ]
+}

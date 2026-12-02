@@ -1,0 +1,72 @@
+{
+  "order": 4,
+  "title": "Gelisah",
+  "slug": "gelisah",
+  "rasa": "Gelisah",
+  "year": 2025,
+  "note": "Dari pinggir lapangan, setiap gerak terasa lebih dekat.",
+  "ambient": "rgb(79 91 78 / 12%)",
+  "photos": [
+    {
+      "file": "6082434519282684824-2.jpg",
+      "frame": "04A",
+      "alt": "Lapangan basket malam terlihat melalui pagar.",
+      "story": "Pagar memisahkan penonton dari permainan, tapi tidak dari debarannya.",
+      "focus": {
+        "x": 0.5,
+        "y": 0.42
+      },
+      "favorite": true
+    },
+    {
+      "file": "6082434519282684826-2.jpg",
+      "frame": "04B",
+      "alt": "Pemain basket bergerak di bawah lampu lapangan.",
+      "story": "Bola berpindah tangan; mata mengikuti sebelum sempat berpikir.",
+      "focus": {
+        "x": 0.5,
+        "y": 0.42
+      }
+    },
+    {
+      "file": "6082434519282684828-2.jpg",
+      "frame": "04C",
+      "alt": "Permainan basket malam dilihat dari pinggir lapangan.",
+      "story": "Di pinggir lapangan, setiap jeda terasa seperti hitungan mundur.",
+      "focus": {
+        "x": 0.5,
+        "y": 0.42
+      }
+    },
+    {
+      "file": "6082434519282684829-2.jpg",
+      "frame": "04D",
+      "alt": "Bola melayang menuju ring dalam pertandingan basket malam.",
+      "story": "Sesaat sebelum bola tiba, seluruh lapangan menahan napas.",
+      "focus": {
+        "x": 0.5,
+        "y": 0.42
+      }
+    },
+    {
+      "file": "6082434519282684830-2.jpg",
+      "frame": "04E",
+      "alt": "Para pemain berkumpul di lapangan basket malam.",
+      "story": "Lingkaran kecil di lapangan, lalu permainan akan dimulai lagi.",
+      "focus": {
+        "x": 0.5,
+        "y": 0.42
+      }
+    },
+    {
+      "file": "6082434519282684832-2.jpg",
+      "frame": "04F",
+      "alt": "Pemain basket malam bergerak di balik pagar.",
+      "story": "Suara sepatu dan sorak menyatu dengan gelap di luar garis lapangan.",
+      "focus": {
+        "x": 0.5,
+        "y": 0.42
+      }
+    }
+  ]
+}

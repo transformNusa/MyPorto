@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#0C0A09"/>
+  <path d="M600 70v490M240 315h720" stroke="#FF3B1F" stroke-opacity=".22"/>
+  <circle cx="600" cy="315" r="170" fill="none" stroke="#EDE6D6" stroke-opacity=".18" stroke-width="2"/>
+  <circle cx="600" cy="315" r="8" fill="#FF3B1F"/>
+  <text x="600" y="292" fill="#EDE6D6" font-family="Georgia,serif" font-size="68" text-anchor="middle">DARKROOM</text>
+  <text x="600" y="370" fill="#FF3B1F" font-family="monospace" font-size="16" letter-spacing="6" text-anchor="middle">PHOTOGRAPHY / CODE</text>
+</svg>

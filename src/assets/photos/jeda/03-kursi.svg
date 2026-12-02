@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1600" viewBox="0 0 1200 1600">
+  <defs>
+    <linearGradient id="room" x2="1" y2="1">
+      <stop stop-color="#29231d"/>
+      <stop offset=".6" stop-color="#181512"/>
+      <stop offset="1" stop-color="#0c0a09"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="1600" fill="url(#room)"/>
+  <path d="M180 180h480v720H180z" fill="#ede6d6" fill-opacity=".05" stroke="#ede6d6" stroke-opacity=".2" stroke-width="8"/>
+  <path d="M420 190v700M190 540h460" stroke="#ede6d6" stroke-opacity=".17" stroke-width="6"/>
+  <path d="M500 1010h390v80H500zM550 1090v330h55v-330M790 1090v330h55v-330" fill="#51443a"/>
+  <path d="M470 1420h480" stroke="#ff3b1f" stroke-opacity=".38" stroke-width="5"/>
+</svg>
