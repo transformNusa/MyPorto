@@ -1,0 +1,33 @@
+{
+  "order": 1,
+  "title": "Fokus",
+  "slug": "fokus",
+  "rasa": "Fokus",
+  "year": 2026,
+  "note": "Menunggu celah, membaca arah, lalu membiarkan momen menentukan hasilnya.",
+  "ambient": "rgb(74 92 101 / 12%)",
+  "photos": [
+    {
+      "file": "1.jpg",
+      "frame": "01",
+      "alt": "Pemain basket bergerak di lapangan luar saat cahaya mulai redup.",
+      "story": "Dari balik garis lapangan, semua mata tertuju pada satu gerakan berikutnya.",
+      "focus": { "x": 0.5, "y": 0.42 },
+      "favorite": true
+    },
+    {
+      "file": "2.jpg",
+      "frame": "02",
+      "alt": "Pemain basket melompat menuju ring di bawah lampu malam.",
+      "story": "Bola naik, langkah menyusul. Sejenak, seluruh lapangan seperti menahan napas.",
+      "focus": { "x": 0.5, "y": 0.42 }
+    },
+    {
+      "file": "3.jpg",
+      "frame": "03",
+      "alt": "Pemain mengarahkan bola ke ring dalam permainan basket sore.",
+      "story": "Satu bidikan, satu tarikan napas, lalu sore kembali ramai.",
+      "focus": { "x": 0.5, "y": 0.42 }
+    }
+  ]
+}

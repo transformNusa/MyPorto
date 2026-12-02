@@ -1,0 +1,47 @@
+{
+  "order": 4,
+  "title": "Jejak",
+  "slug": "jejak",
+  "rasa": "Jejak",
+  "year": 2026,
+  "note": "Cahaya dan arsitektur menyimpan tanda-tanda kecil dari orang yang pernah lewat.",
+  "ambient": "rgb(88 78 72 / 12%)",
+  "photos": [
+    {
+      "file": "31.jpg",
+      "frame": "31",
+      "alt": "Orang-orang terlihat melalui kaca sebuah toko yang terang.",
+      "story": "Siluet lewat di balik kaca, masing-masing membawa cerita sendiri.",
+      "focus": { "x": 0.5, "y": 0.42 },
+      "favorite": true
+    },
+    {
+      "file": "32.jpg",
+      "frame": "32",
+      "alt": "Dua orang bertemu di tangga gedung dengan pantulan cahaya.",
+      "story": "Dua langkah bersilang di antara cahaya; sebentar lagi mereka berpisah arah.",
+      "focus": { "x": 0.5, "y": 0.42 }
+    },
+    {
+      "file": "33.jpg",
+      "frame": "33",
+      "alt": "Seseorang duduk di tepi tangga ruang publik pada malam hari.",
+      "story": "Ia duduk di pinggir keramaian, menyisakan ruang untuk pikirannya sendiri.",
+      "focus": { "x": 0.5, "y": 0.42 }
+    },
+    {
+      "file": "34.jpg",
+      "frame": "34",
+      "alt": "Tangga luar gedung dan pepohonan terlihat dalam cahaya siang.",
+      "story": "Garis tangga, bayangan pohon, dan langkah yang tak terlihat lagi.",
+      "focus": { "x": 0.5, "y": 0.42 }
+    },
+    {
+      "file": "35.jpg",
+      "frame": "35",
+      "alt": "Pemain basket berkumpul di lapangan terbuka setelah permainan.",
+      "story": "Permainan usai, tetapi jejak langkah dan obrolan masih tertinggal di lapangan.",
+      "focus": { "x": 0.5, "y": 0.42 }
+    }
+  ]
+}

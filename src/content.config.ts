@@ -8,7 +8,7 @@ const rolls = defineCollection({
     order: z.number(),
     title: z.string(),
     slug: z.string(),
-    rasa: z.enum(["Rindu", "Hangat", "Tenang", "Gelisah", "Jenaka"]),
+    rasa: z.enum(["Fokus", "Gairah", "Hening", "Jejak"]),
     year: z.number(),
     note: z.string(),
     ambient: z.string(),

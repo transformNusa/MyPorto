@@ -1,0 +1,47 @@
+{
+  "order": 2,
+  "title": "Gairah",
+  "slug": "gairah",
+  "rasa": "Gairah",
+  "year": 2026,
+  "note": "Lampu, percakapan, dan aroma makanan membuat malam terus bergerak.",
+  "ambient": "rgb(116 98 72 / 12%)",
+  "photos": [
+    {
+      "file": "11.jpg",
+      "frame": "11",
+      "alt": "Penjual dan pengunjung berbincang di bawah lampu lapak malam.",
+      "story": "Di bawah satu lampu, obrolan singkat membuat malam terasa dekat.",
+      "focus": { "x": 0.5, "y": 0.42 },
+      "favorite": true
+    },
+    {
+      "file": "12.jpg",
+      "frame": "12",
+      "alt": "Keramaian pasar malam berpendar dengan lampu dan warna.",
+      "story": "Warna-warna kecil berpendar di tengah riuh yang belum ingin reda.",
+      "focus": { "x": 0.5, "y": 0.42 }
+    },
+    {
+      "file": "13.jpg",
+      "frame": "13",
+      "alt": "Anak-anak memperhatikan kegiatan di sebuah lapak pasar.",
+      "story": "Rasa ingin tahu mereka lebih terang daripada lampu di atas meja.",
+      "focus": { "x": 0.5, "y": 0.42 }
+    },
+    {
+      "file": "14.jpg",
+      "frame": "14",
+      "alt": "Seekor kuda melintas di jalan malam di antara kendaraan.",
+      "story": "Di antara kendaraan dan lampu, seekor kuda melintas dan kota memberi jalan.",
+      "focus": { "x": 0.5, "y": 0.42 }
+    },
+    {
+      "file": "15.jpg",
+      "frame": "15",
+      "alt": "Pengunjung berkumpul di sekitar lapak makanan yang terang.",
+      "story": "Asap tipis dan percakapan membuat jalan pulang terasa lebih jauh.",
+      "focus": { "x": 0.5, "y": 0.42 }
+    }
+  ]
+}

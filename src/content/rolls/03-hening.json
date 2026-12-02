@@ -1,0 +1,68 @@
+{
+  "order": 3,
+  "title": "Hening",
+  "slug": "hening",
+  "rasa": "Hening",
+  "year": 2026,
+  "note": "Di antara beton, kaca, dan cahaya kota, selalu ada ruang untuk berhenti sebentar.",
+  "ambient": "rgb(74 92 101 / 12%)",
+  "photos": [
+    {
+      "file": "21.jpg",
+      "frame": "21",
+      "alt": "Seseorang berdiri di tangga gedung yang diterangi cahaya hangat.",
+      "story": "Langkah-langkah lain berlalu; ia memilih tinggal sejenak di tangga.",
+      "focus": { "x": 0.5, "y": 0.42 },
+      "favorite": true
+    },
+    {
+      "file": "22.jpg",
+      "frame": "22",
+      "alt": "Tulisan neon menyala di atas restoran yang tenang pada malam hari.",
+      "story": "Neon memantul pada kaca, sementara malam berjalan dengan ritmenya sendiri.",
+      "focus": { "x": 0.5, "y": 0.42 }
+    },
+    {
+      "file": "23.jpg",
+      "frame": "23",
+      "alt": "Seseorang berdiri di jalur taman di bawah bayangan pepohonan.",
+      "story": "Di antara pohon dan lampu jalan, seseorang membawa pulang sisa harinya.",
+      "focus": { "x": 0.5, "y": 0.42 }
+    },
+    {
+      "file": "24.jpg",
+      "frame": "24",
+      "alt": "Dua orang berbincang di area teduh pada malam hari.",
+      "story": "Tak banyak yang terlihat, tapi percakapan kecil tetap menemukan tempatnya.",
+      "focus": { "x": 0.5, "y": 0.42 }
+    },
+    {
+      "file": "25.jpg",
+      "frame": "25",
+      "alt": "Orang-orang berkumpul dekat kendaraan di bawah pepohonan malam.",
+      "story": "Di bawah pohon, beberapa orang berhenti sebelum kembali ke jalan.",
+      "focus": { "x": 0.5, "y": 0.42 }
+    },
+    {
+      "file": "26.jpg",
+      "frame": "26",
+      "alt": "Cahaya papan toko memantul pada lantai yang gelap.",
+      "story": "Toko mulai sepi; cahaya di lantai masih tinggal lebih lama.",
+      "focus": { "x": 0.5, "y": 0.42 }
+    },
+    {
+      "file": "27.jpg",
+      "frame": "27",
+      "alt": "Jembatan kecil dan pepohonan membentuk garis tenang di siang hari.",
+      "story": "Jalur ini tidak terburu-buru mengantar siapa pun ke mana-mana.",
+      "focus": { "x": 0.5, "y": 0.42 }
+    },
+    {
+      "file": "28.jpg",
+      "frame": "28",
+      "alt": "Permainan basket malam terlihat dari balik pagar lapangan.",
+      "story": "Dari sisi lapangan, gerak para pemain menjadi bayang-bayang yang berulang.",
+      "focus": { "x": 0.5, "y": 0.42 }
+    }
+  ]
+}

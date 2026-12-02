@@ -1,4 +1,4 @@
-import { readdir, readFile, mkdir, writeFile } from "node:fs/promises";
+import { access, readdir, readFile, mkdir, rm, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import sharp from "sharp";
@@ -49,6 +49,13 @@ async function processPhoto(roll, photo) {
   const inputPath = path.resolve(photosDirectory, photo.file);
   if (!inputPath.startsWith(`${photosDirectory}${path.sep}`)) {
     throw new Error(`Photo path escapes src/data: ${photo.file}`);
+  }
+
+  try {
+    await access(inputPath);
+  } catch (error) {
+    if (error.code !== "ENOENT") throw error;
+    throw new Error(`Photo source not found: ${photo.file}. Add it to src/data before building.`);
   }
 
   const metadata = await sharp(inputPath).metadata();
@@ -112,6 +119,7 @@ async function processPhoto(roll, photo) {
 
 await mkdir(rollsDirectory, { recursive: true });
 await mkdir(photosDirectory, { recursive: true });
+await rm(outputDirectory, { recursive: true, force: true });
 await mkdir(outputDirectory, { recursive: true });
 
 const rollFiles = await findRollFiles(rollsDirectory);
