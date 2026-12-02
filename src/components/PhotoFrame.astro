@@ -20,7 +20,7 @@ interface Props {
   rasa: string;
   position: number;
   total: number;
-  layout?: "featured" | "sequence" | "contact";
+  layout?: "featured" | "sequence" | "contact" | "screen";
   size?: "large" | "medium" | "small";
   ratio?: "4:5" | "2:3" | "3:2";
 }
@@ -38,6 +38,8 @@ const avifSrcset = asset.variants.avif.map((variant) => `${variant.src} ${varian
 const webpSrcset = asset.variants.webp.map((variant) => `${variant.src} ${variant.width}w`).join(", ");
 const sizes = layout === "featured"
   ? "(max-width: 700px) 100vw, 48vw"
+  : layout === "screen"
+    ? "(max-width: 700px) 100vw, 58vw"
   : layout === "sequence"
     ? "(max-width: 700px) 76vw, 34vw"
     : "(max-width: 700px) 50vw, 25vw";

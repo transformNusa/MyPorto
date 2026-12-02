@@ -8,63 +8,15 @@ import { siteConfig } from "../site.config";
 const rolls = (await getCollection("rolls")).sort(
   (first, second) => first.data.order - second.data.order,
 );
-const totalFrames = rolls.reduce((total, roll) => total + roll.data.photos.length, 0);
+const activeRolls = rolls
+  .map((roll, rollIndex) => ({
+    roll,
+    photos: rollIndex === 0 ? roll.data.photos.slice(1, 3) : roll.data.photos.slice(0, 3),
+  }))
+  .filter(({ photos }) => photos.length > 0);
+const totalFrames = rolls.reduce((total, roll) => total + Math.min(3, roll.data.photos.length), 0);
 const featuredRoll = rolls[0];
 const featuredPhoto = featuredRoll?.data.photos[0];
-type Pattern = "A" | "B" | "C";
-type SlotSize = "large" | "medium" | "small";
-
-const patternCapacity: Record<Pattern, number> = { A: 3, B: 1, C: 2 };
-
-const autoLayout = (count: number): Pattern[] => {
-  if (count <= 0) return [];
-  const patterns: Pattern[] = [];
-  let remaining = count;
-  let aIndex = 0;
-  while (remaining >= 3) {
-    patterns.push("A");
-    remaining -= 3;
-    aIndex += 1;
-  }
-  if (remaining === 2) patterns.push("C");
-  if (remaining === 1) patterns.push("B");
-  return patterns;
-};
-
-const validateLayout = (roll: (typeof rolls)[number]) => {
-  const override = roll.data.layout;
-  if (!override) return autoLayout(roll.data.photos.length);
-  const capacity = override.reduce((total, pattern) => total + patternCapacity[pattern], 0);
-  if (capacity !== roll.data.photos.length) {
-    console.warn(
-      `[roll:${roll.data.slug}] layout capacity ${capacity} does not match ${roll.data.photos.length} photos; falling back to AUTO.`,
-    );
-    return autoLayout(roll.data.photos.length);
-  }
-  return override;
-};
-
-const rollLayouts = rolls.map((roll) => {
-  const rollIndex = rolls.indexOf(roll);
-  const layoutPhotos = rollIndex === 0 ? roll.data.photos.slice(1) : roll.data.photos;
-  const layoutRoll = { ...roll, data: { ...roll.data, photos: layoutPhotos } };
-  const patterns = validateLayout(layoutRoll);
-  const groups: Array<{ pattern: Pattern; mirror: boolean; photos: typeof roll.data.photos }> = [];
-  let cursor = 0;
-  let aIndex = 0;
-  for (const pattern of patterns) {
-    const capacity = patternCapacity[pattern];
-    groups.push({
-      pattern,
-      mirror: pattern === "A" && aIndex++ % 2 === 1,
-      photos: layoutPhotos.slice(cursor, cursor + capacity),
-    });
-    cursor += capacity;
-  }
-  return { roll, groups };
-});
-
-let absolutePosition = 1;
 ---
 
 <BaseLayout
@@ -138,51 +90,50 @@ let absolutePosition = 1;
       </div>
 
       <div class="roll-list" data-roll-list>
-        {rollLayouts.map(({ roll, groups }) => {
-          return (
-            <section
-              class="roll-section"
-              id={`roll-${roll.data.slug}`}
-              aria-labelledby={`roll-title-${roll.data.slug}`}
-              data-roll={roll.data.slug}
-              data-ambient={roll.data.ambient}
-              style={`--roll-ambient: ${siteConfig.rolls[roll.data.slug as keyof typeof siteConfig.rolls]?.backdrop ?? roll.data.ambient}`}
-            >
-              <header class="roll-section__heading">
-                <span class="roll-section__serial mono">ROLL {String(roll.data.order).padStart(2, "0")} · {roll.data.year} · {String(roll.data.photos.length).padStart(2, "0")} BINGKAI</span>
-                <h2 id={`roll-title-${roll.data.slug}`}>{roll.data.rasa}<em>.</em></h2>
-                <p>{roll.data.note}</p>
-              </header>
-              <div class="gallery-wall">
-                {groups.map((group) => (
-                  <div
-                    class:list={["gallery-pattern", `gallery-pattern--${group.pattern}`, group.mirror && "gallery-pattern--mirror"]}
-                    data-pattern={group.pattern}
-                  >
-                    {group.photos.map((photo) => {
-                      absolutePosition += 1;
-                      const slotSize: SlotSize = group.pattern === "A"
-                        ? (group.photos.indexOf(photo) === 0 ? "large" : "small")
-                        : group.pattern === "C" ? "medium" : "large";
-                      const ratio = photo.ratio ?? (slotSize === "large" ? "4:5" : slotSize === "medium" ? "4:5" : "2:3");
-                      return (
-                        <PhotoFrame
-                          photo={photo}
-                          rasa={roll.data.rasa}
-                          position={absolutePosition}
-                          total={totalFrames}
-                          layout="contact"
-                          size={photo.size ?? slotSize}
-                          ratio={ratio}
-                        />
-                      );
-                    })}
-                  </div>
-                ))}
-              </div>
-            </section>
-          );
-        })}
+        {activeRolls.map(({ roll, photos }, rollIndex) => (
+          <section
+            class="roll-section"
+            id={`roll-${roll.data.slug}`}
+            aria-labelledby={`roll-title-${roll.data.slug}`}
+            data-roll={roll.data.slug}
+            data-ambient={roll.data.ambient}
+            style={`--roll-ambient: ${siteConfig.rolls[roll.data.slug as keyof typeof siteConfig.rolls]?.backdrop ?? roll.data.ambient}`}
+          >
+            <header class="roll-section__heading">
+              <span class="roll-section__serial mono">CHAPTER {String(roll.data.order).padStart(2, "0")} · {roll.data.year}</span>
+              <h2 id={`roll-title-${roll.data.slug}`}>{roll.data.rasa}<em>.</em></h2>
+              <p>{roll.data.note}</p>
+            </header>
+
+            <div class="story-roll">
+              {photos.map((photo, photoIndex) => {
+                const position = rolls
+                  .slice(0, rollIndex)
+                  .reduce((total, priorRoll) => total + Math.min(3, priorRoll.data.photos.length), 0)
+                  + photoIndex + 2;
+                return (
+                  <article class="photo-story-screen" data-story-screen>
+                    <div class="photo-story-screen__chapter mono">
+                      <span>{String(position).padStart(2, "0")}</span>
+                      <span>{roll.data.rasa} · {photo.frame}</span>
+                    </div>
+                    <PhotoFrame
+                      photo={photo}
+                      rasa={roll.data.rasa}
+                      position={position}
+                      total={totalFrames}
+                      layout="screen"
+                    />
+                    <div class="photo-story-screen__caption">
+                      <span class="mono">{photo.frame} · {roll.data.rasa}</span>
+                      <p>{photo.story}</p>
+                    </div>
+                  </article>
+                );
+              })}
+            </div>
+          </section>
+        ))}
       </div>
 
       <section class="next-frame-invitation" aria-label="Ajakan sesi foto">
