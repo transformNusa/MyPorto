@@ -539,6 +539,96 @@
           }
         ]
       }
+    },
+    "Alip.png": {
+      "width": 742,
+      "height": 1012,
+      "placeholder": "data:image/webp;base64,UklGRoQCAABXRUJQVlA4WAoAAAAQAAAAFwAAIAAAQUxQSFkBAAABkGttu2k735zzxGj3BcRobVTp7dZJZ6u1zdZJaZutbTtr/vP7irX2zC1ExAQgt8kBfXm7vgaP/IDFMlFvt7WBz3GoPZQxWdS2vICZKkgy6gGyA2bVOw2Xt6iq0Eb4vG2Kpaj9eR7Hq0yPA/KOVkWthc8JmK6CZKFVcC7HoeVNWWkSGpAbGqHTByUW2oxGGc7BoeltGan3vdBQx6H50GkHXihJor4NQ3Alh9oZUaLKKWklSg4NJ1TEmFSdolYBQMASFcpOpn6AR9fPYhYZtQjOu1My5cm0C40wqBDzJNOZgG6vxf9Kuo85v5TqkfVuDxCN5ZLICtOVtSqYpTIVhz8VpQqWK0wnYFQ186biO2OSKFaqTH1rj4NKNGOlqk3H4VuPOflXLKsuTVMRHEKHIeeVVJ9J39vDu+A9+paYYd3hATTCRBmpSpKFxqMBQMB+RbNoMcZolgrNRwAAVlA4IAQBAACwBgCdASoYACEAPwFmrE+rJSQiMBVdUWAgCUAZRBkexuV9HubcQCY32HpebGluIp4cPhKZBZqFciOqVb1gAAD+93maZAi83CqNGSPdXkIaLGzSUIpWz5Bwnd6TxbFX14MOjdwN+WYxGI2R+KT3N5F6xBvCwIQDsCgAVqHAuK1S6NGKZJKs2GlkMa+0sAJpIserOsNSd6CSfiUTE6O34/A9wSiopV+ofLQYNuzKxbS8/JU2lADB+DjLWV+2bCEK/p/oi77tXExr4WYS/TW4kGw9pSCjWRk44VtpI1uvx0qveoBCH52f+z8jFGy2Q/sLpha2aAfxNDUGFcE0+am6/bRDzYAAAA==",
+      "exif": {
+        "camera": null,
+        "lens": null,
+        "focalLength": null,
+        "aperture": null,
+        "shutter": null,
+        "iso": null,
+        "date": null
+      },
+      "variants": {
+        "avif": [
+          {
+            "src": "/images/processed/identity/Alip-480.avif",
+            "width": 480,
+            "height": 655
+          },
+          {
+            "src": "/images/processed/identity/Alip-742.avif",
+            "width": 742,
+            "height": 1012
+          }
+        ],
+        "webp": [
+          {
+            "src": "/images/processed/identity/Alip-480.webp",
+            "width": 480,
+            "height": 655
+          },
+          {
+            "src": "/images/processed/identity/Alip-742.webp",
+            "width": 742,
+            "height": 1012
+          }
+        ]
+      }
+    },
+    "logo.png": {
+      "width": 1254,
+      "height": 1254,
+      "placeholder": "data:image/webp;base64,UklGRvYBAABXRUJQVlA4WAoAAAAQAAAAFwAAFwAAQUxQSOgAAAABkFvbtmo3+577M1ETzIyxlEkxM0PKShVRCdgEmpkKcOTUwwWwL5xtuO8ZC4iICcBfaIwxv0MsAFj5FWMBW1wsgJh8guqjV+/evtgvh81lsP6JSirfr0FyCPYYnI/Bu8hdSIbFIH3QpA/aB0kYyBN6VSVV1fMOTELQHjSqkqRq5Md6yE8FzDNoQlWj5xAKqQ06VdWEfuVy1izDT2nPsZSg8QtjVuTnJshPBrigy3K8gUFS0P1Zfcrp515ICoJ50jnvnWeYgiBbMPCGSipf90OQV1A2ef7w/vFQEQT5xSAt+FVTsMZYi/8vVlA4IOgAAABQBgCdASoYABgAPwFwrVErJiQiqA1RYCAJbADIuBm6AmlUiFwxEWlsZc6AZeBGiS1/kA2XQ1N1AisMAAD+4zFibRFfLW9gPZCSuczcwFzpRYmJgg32uplPstQoa5sRq2Ej2yJO12eMHy6EHVXtj7yAs9EVSbXIUvuuTmy/JINi0I9JMG8T9oqgpLrTl+CU9NDJHwPo5IuhKTu1m4FZSvpQVji5Zr1iEoNtpjUqH+UlqP6KfdHfUYKvZQBdTdoTofqCbkNJ3Iu12Uh5oHR1Koes5PcjdPWrqL7pHdes+uMZM1CveOCEAAAA",
+      "exif": {
+        "camera": null,
+        "lens": null,
+        "focalLength": null,
+        "aperture": null,
+        "shutter": null,
+        "iso": null,
+        "date": null
+      },
+      "variants": {
+        "avif": [
+          {
+            "src": "/images/processed/identity/logo-480.avif",
+            "width": 480,
+            "height": 480
+          },
+          {
+            "src": "/images/processed/identity/logo-960.avif",
+            "width": 960,
+            "height": 960
+          },
+          {
+            "src": "/images/processed/identity/logo-1254.avif",
+            "width": 1254,
+            "height": 1254
+          }
+        ],
+        "webp": [
+          {
+            "src": "/images/processed/identity/logo-480.webp",
+            "width": 480,
+            "height": 480
+          },
+          {
+            "src": "/images/processed/identity/logo-960.webp",
+            "width": 960,
+            "height": 960
+          },
+          {
+            "src": "/images/processed/identity/logo-1254.webp",
+            "width": 1254,
+            "height": 1254
+          }
+        ]
+      }
     }
   }
 }

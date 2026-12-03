@@ -2,26 +2,42 @@
 import { getCollection } from "astro:content";
 import BaseLayout from "../layouts/BaseLayout.astro";
 import PhotoFrame from "../components/PhotoFrame.astro";
+import photoManifestJson from "../generated/photo-manifest.json";
 import { site } from "../data/site";
 import { siteConfig } from "../site.config";
+
+interface ProcessedImage {
+  width: number;
+  height: number;
+  variants: { webp: Array<{ src: string; width: number }> };
+}
+
+const processedImages = (photoManifestJson as { photos: Record<string, ProcessedImage> }).photos;
+const profilePortrait = processedImages["Alip.png"];
+if (!profilePortrait) {
+  throw new Error("Missing processed identity portrait Alip.png.");
+}
+const profileSrc = profilePortrait.variants.webp.at(-1)?.src;
+if (!profileSrc) {
+  throw new Error("Processed identity portrait Alip.png has no WebP variants.");
+}
+const profileSrcset = profilePortrait.variants.webp
+  .map((variant) => `${variant.src} ${variant.width}w`)
+  .join(", ");
 
 const rolls = (await getCollection("rolls")).sort(
   (first, second) => first.data.order - second.data.order,
 );
 const activeRolls = rolls
-  .map((roll, rollIndex) => ({
-    roll,
-    photos: rollIndex === 0 ? roll.data.photos.slice(1, 3) : roll.data.photos.slice(0, 3),
-  }))
+  .map((roll) => ({ roll, photos: roll.data.photos.slice(0, 3) }))
   .filter(({ photos }) => photos.length > 0);
-const totalFrames = rolls.reduce((total, roll) => total + Math.min(3, roll.data.photos.length), 0);
+const totalFrames = activeRolls.reduce((total, { photos }) => total + photos.length, 0);
 const featuredRoll = rolls[0];
-const featuredPhoto = featuredRoll?.data.photos[0];
 ---
 
 <BaseLayout
   title="Photography"
-  description="Catatan fotografi dalam empat rasa: Fokus, Gairah, Hening, dan Jejak."
+  description="Portofolio fotografi MasAlipPhoto - catatan visual dalam empat rasa: Fokus, Gairah, Hening, dan Jejak."
   active="photography"
   ogImage="/images/og-darkroom.svg"
 >
@@ -32,33 +48,32 @@ const featuredPhoto = featuredRoll?.data.photos[0];
     style={`--selected-ambient: ${featuredRoll?.data.ambient ?? "transparent"}`}
   >
     <div class="world-shell">
-      {featuredRoll && featuredPhoto && (
+      {featuredRoll && (
         <section class="photography-hero" aria-labelledby="page-title">
           <span class="studio-tally" aria-label="Studio aktif"><span></span> ON AIR</span>
-          <div class="photography-hero__portrait">
-            <PhotoFrame
-              photo={featuredPhoto}
-              rasa={featuredRoll.data.rasa}
-              position={1}
-              total={totalFrames}
-              layout="featured"
+          <figure class="photography-hero__portrait">
+            <img
+              src={profileSrc}
+              srcset={profileSrcset}
+              sizes="(max-width: 700px) 100vw, 55vw"
+              width={profilePortrait.width}
+              height={profilePortrait.height}
+              alt={`Potret ${site.realName}`}
+              loading="eager"
+              fetchpriority="high"
+              decoding="async"
             />
-          </div>
+          </figure>
           <div class="photography-hero__copy">
-            <h1 id="page-title">{site.displayName}</h1>
+            <h1 id="page-title">{site.realName.split(" ")[0]}</h1>
             <p class="photography-hero__motto">Setiap bingkai menyimpan <em>rasa.</em></p>
-            <details class="story-reveal">
-              <summary>Baca ceritanya <span aria-hidden="true">↗</span></summary>
-              <p>{featuredPhoto.story}</p>
-              {featuredPhoto.subject && <small>{featuredPhoto.subject} · dengan izin</small>}
-            </details>
           </div>
         </section>
       )}
 
       <div class="photography-controls">
         <output class="frame-counter mono" data-frame-counter aria-live="polite">
-          FRAME 01 / {String(totalFrames).padStart(2, "0")}
+          ALIP / STUDIO RASA
         </output>
         <div class="darkroom-settings">
           <button class="darkroom-settings__toggle" type="button" data-settings-toggle aria-expanded="false" aria-controls="darkroom-settings-panel" aria-label="Buka pengaturan tampilan">
@@ -107,10 +122,10 @@ const featuredPhoto = featuredRoll?.data.photos[0];
 
             <div class="story-roll">
               {photos.map((photo, photoIndex) => {
-                const position = rolls
+                const position = activeRolls
                   .slice(0, rollIndex)
-                  .reduce((total, priorRoll) => total + Math.min(3, priorRoll.data.photos.length), 0)
-                  + photoIndex + 2;
+                  .reduce((total, priorRoll) => total + priorRoll.photos.length, 0)
+                  + photoIndex + 1;
                 return (
                   <article class="photo-story-screen" data-story-screen>
                     <div class="photo-story-screen__chapter mono">

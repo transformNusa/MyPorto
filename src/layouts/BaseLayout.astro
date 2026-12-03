@@ -1,6 +1,7 @@
 ---
 import "../styles/global.css";
 import { ClientRouter } from "astro:transitions";
+import photoManifestJson from "../generated/photo-manifest.json";
 import { site } from "../data/site";
 
 interface Props {
@@ -14,6 +15,11 @@ interface Props {
 const { title, description, world = "negative", active, ogImage = "/images/og-darkroom.svg" } = Astro.props;
 const canonical = Astro.site ? new URL(Astro.url.pathname, Astro.site).href : undefined;
 const socialImage = Astro.site ? new URL(ogImage, Astro.site).href : ogImage;
+const logo = (photoManifestJson as {
+  photos: Record<string, { width: number; height: number; variants: { webp: Array<{ src: string }> } }>;
+}).photos["logo.png"];
+const logoSrc = logo?.variants.webp.at(-1)?.src;
+if (!logoSrc) throw new Error("Missing processed site logo logo.png.");
 ---
 
 <!doctype html>
@@ -42,7 +48,8 @@ const socialImage = Astro.site ? new URL(ogImage, Astro.site).href : ogImage;
     <a class="skip-link" href="#main">Langsung ke isi</a>
     <header class="site-header">
       <a class="site-brand" href="/" aria-label={`${site.displayName}, halaman fotografi`}>
-        {site.displayName} <span class="accent">/</span> DARKROOM
+        <img class="site-logo" src={logoSrc} width="42" height="42" alt="" aria-hidden="true" />
+        {site.displayName} <span class="accent">/</span> STUDIO RASA
       </a>
       <nav class="site-nav" aria-label="Navigasi utama">
         <a href="/" aria-current={active === "photography" ? "page" : undefined}>Photography</a>
@@ -64,7 +71,7 @@ const socialImage = Astro.site ? new URL(ogImage, Astro.site).href : ogImage;
         ))}
         {site.email && <a href={`mailto:${site.email}`}>{site.email}</a>}
       </div>
-      <span class="site-footer__meta">Film &amp; code · {new Date().getFullYear()}</span>
+      <span class="site-footer__meta">Photography &amp; code · {new Date().getFullYear()}</span>
     </footer>
   </body>
 </html>

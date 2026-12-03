@@ -131,5 +131,9 @@ for (const rollFile of rollFiles) {
   }
 }
 
+for (const file of ["Alip.png", "logo.png"]) {
+  await processPhoto({ slug: "identity" }, { file });
+}
+
 await writeFile(manifestPath, `${JSON.stringify(manifest, null, 2)}\n`);
 console.log(`Processed ${Object.keys(manifest.photos).length} photos into responsive AVIF/WebP variants.`);

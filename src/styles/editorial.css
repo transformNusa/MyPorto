@@ -56,6 +56,15 @@
   line-height: 1.28;
 }
 
+.about-page__bio .about-page__brand-name {
+  margin-top: 8px;
+  color: var(--accent);
+  font-family: var(--font-mono);
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
 .about-page__bio .about-page__role {
   color: var(--text);
   font-family: var(--font-display);

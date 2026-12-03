@@ -19,7 +19,8 @@ const whatsappHref = `https://wa.me/62${site.whatsapp.replace(/^0/, "").replace(
     <section class="about-page__bio" aria-labelledby="about-bio-title">
       <span class="mono">01 / SEDIKIT TENTANG AKU</span>
       <div>
-        <h2 id="about-bio-title">{site.displayName}.</h2>
+        <h2 id="about-bio-title">{site.realName}.</h2>
+        <p class="about-page__brand-name">aka <strong>{site.displayName}</strong></p>
         <p>{site.bio}</p>
         <p class="about-page__role">{site.role}</p>
         <ul class="about-page__skills" aria-label="Bidang yang dikerjakan">

@@ -18,7 +18,7 @@ const setupPhotography = () => {
   const page = document.querySelector<HTMLElement>(".photography-page");
   if (!page) return;
 
-  const frames = Array.from(page.querySelectorAll<HTMLElement>("[data-frame]"));
+  const frames = Array.from(page.querySelectorAll<HTMLElement>("figure[data-frame][data-position]"));
   const openers = Array.from(page.querySelectorAll<HTMLButtonElement>("[data-gallery-photo]"));
   const counter = page.querySelector<HTMLOutputElement>("[data-frame-counter]");
   const dialog = document.querySelector<HTMLDialogElement>(".lightbox");

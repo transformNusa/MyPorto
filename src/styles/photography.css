@@ -1613,12 +1613,50 @@ body.is-intro-active {
 }
 
 .photography-hero__portrait {
+  position: relative;
+  display: grid;
+  min-height: min(78svh, 780px);
+  place-items: end center;
   max-width: 580px;
+  isolation: isolate;
   margin-inline: auto;
+}
+
+.photography-hero__portrait::before {
+  position: absolute;
+  z-index: -1;
+  top: 4%;
+  right: 2%;
+  width: 72%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: radial-gradient(
+    ellipse at 72% 24%,
+    rgb(237 230 214 / 23%),
+    rgb(237 230 214 / 9%) 26%,
+    transparent 70%
+  );
+  content: "";
+  filter: blur(18px);
+  pointer-events: none;
+}
+
+.photography-hero__portrait img {
+  display: block;
+  width: 100%;
+  height: min(78svh, 780px);
+  object-fit: contain;
+  object-position: center bottom;
+  filter: drop-shadow(0 20px 34px rgb(0 0 0 / 24%));
 }
 
 .photography-hero__copy {
   max-width: 360px;
+}
+
+.photography-hero__motto {
+  max-width: 16ch;
+  font-size: clamp(22px, 2.5vw, 34px);
 }
 
 .photography-controls {
@@ -1803,7 +1841,12 @@ body.is-intro-active {
   }
 
   .photography-hero__portrait {
+    min-height: min(62svh, 560px);
     max-width: 420px;
+  }
+
+  .photography-hero__portrait img {
+    height: min(62svh, 560px);
   }
 
   .photography-controls {

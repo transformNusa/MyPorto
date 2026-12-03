@@ -1,5 +1,37 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect width="64" height="64" rx="32" fill="#0C0A09"/>
-  <circle cx="32" cy="32" r="20" fill="none" stroke="#FF3B1F" stroke-width="2"/>
-  <circle cx="32" cy="32" r="5" fill="#FF3B1F"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Background -->
+  <circle cx="100" cy="100" r="100" fill="#2C3E50"/>
+  
+  <!-- White ring -->
+  <circle cx="100" cy="100" r="85" fill="none" stroke="#FFFFFF" stroke-width="8"/>
+  
+  <!-- Orange aperture blades -->
+  <g id="aperture">
+    <!-- Blade 1 -->
+    <path d="M 100 15 L 135 60 L 65 60 Z" fill="#FFA500"/>
+    <!-- Blade 2 -->
+    <path d="M 185 100 L 140 65 L 140 135 Z" fill="#FFB84D"/>
+    <!-- Blade 3 -->
+    <path d="M 100 185 L 65 140 L 135 140 Z" fill="#FFA500"/>
+    <!-- Blade 4 -->
+    <path d="M 15 100 L 60 135 L 60 65 Z" fill="#FFB84D"/>
+    <!-- Blade 5 -->
+    <path d="M 150 50 L 125 90 L 95 70 Z" fill="#FFC04D"/>
+    <!-- Blade 6 -->
+    <path d="M 150 150 L 105 130 L 125 110 Z" fill="#FFC04D"/>
+    <!-- Blade 7 -->
+    <path d="M 50 150 L 75 110 L 95 130 Z" fill="#FFC04D"/>
+    <!-- Blade 8 -->
+    <path d="M 50 50 L 95 70 L 75 90 Z" fill="#FFC04D"/>
+  </g>
+  
+  <!-- Center smiley face -->
+  <circle cx="100" cy="100" r="35" fill="#2C3E50"/>
+  
+  <!-- Smiley eyes -->
+  <circle cx="90" cy="90" r="4" fill="#FFFFFF"/>
+  <circle cx="110" cy="90" r="4" fill="#FFFFFF"/>
+  
+  <!-- Smiley mouth (smile arc) -->
+  <path d="M 85 105 Q 100 115 115 105" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
 </svg>
