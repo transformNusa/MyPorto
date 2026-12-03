@@ -221,9 +221,9 @@
       }
     },
     "13.jpg": {
-      "width": 917,
-      "height": 1375,
-      "placeholder": "data:image/webp;base64,UklGRlQBAABXRUJQVlA4IEgBAAAQCACdASoYACQAPwFuq1CrJiOiqqwBYCAJZACByHi5S6Jlrahw7rLkc8z9cdtoDn0zUYpXBhX/oEmiyb+VYuSVvDoJnOX0gAoAAP6ByaUahdSljSz3tCLanDz66WuqCheVTL/NQnO9WkoiPTf3ELiGoMIF4vuVFGCGKEA4wt+63ETIv4QR0k3mTqfPUvJm8HwiZLHeXY3FQTJtH16sqfQKfM56Iq5GRrZjUpf66pGzrAtqu6bokynnmyoetA3S7wcoqTugvgwb4EIRA1agqZdreK8rTg1PlrRYVnIqSMy7eTRZPEno8GLaglaturlM1YKd9shF6tZw59khxJ7IPTNy8YbFQSksowWXV1DeEp5L2w6RltN3nYuiwOF1UGviXhp1KYTDKlK7SQa5qCf08XCdT1qIf/67kdk4j0Jo5emgaxOgVVLwcEAA",
+      "width": 654,
+      "height": 981,
+      "placeholder": "data:image/webp;base64,UklGRnYAAABXRUJQVlA4IGoAAAAQBACdASoYACQAPwFsrVArJaQiqqwBYCAJYwDM0FEuZfLUWJa+l7/TAAD+9IKOgZ3N7/94ZYRwCvYyk1kFLTF6C4fRw5pcT1ulVc3hnfqsJ/eT1e8aC+HHUtv9BwWe0jzfGIm6vDZQsAAA",
       "exif": {
         "camera": null,
         "lens": null,
@@ -241,9 +241,9 @@
             "height": 720
           },
           {
-            "src": "/images/processed/gairah/13-917.avif",
-            "width": 917,
-            "height": 1375
+            "src": "/images/processed/gairah/13-654.avif",
+            "width": 654,
+            "height": 981
           }
         ],
         "webp": [
@@ -253,107 +253,17 @@
             "height": 720
           },
           {
-            "src": "/images/processed/gairah/13-917.webp",
-            "width": 917,
-            "height": 1375
-          }
-        ]
-      }
-    },
-    "14.jpg": {
-      "width": 654,
-      "height": 981,
-      "placeholder": "data:image/webp;base64,UklGRnYAAABXRUJQVlA4IGoAAAAQBACdASoYACQAPwFsrVArJaQiqqwBYCAJYwDM0FEuZfLUWJa+l7/TAAD+9IKOgZ3N7/94ZYRwCvYyk1kFLTF6C4fRw5pcT1ulVc3hnfqsJ/eT1e8aC+HHUtv9BwWe0jzfGIm6vDZQsAAA",
-      "exif": {
-        "camera": null,
-        "lens": null,
-        "focalLength": null,
-        "aperture": null,
-        "shutter": null,
-        "iso": null,
-        "date": "2026-11-30"
-      },
-      "variants": {
-        "avif": [
-          {
-            "src": "/images/processed/gairah/14-480.avif",
-            "width": 480,
-            "height": 720
-          },
-          {
-            "src": "/images/processed/gairah/14-654.avif",
+            "src": "/images/processed/gairah/13-654.webp",
             "width": 654,
             "height": 981
-          }
-        ],
-        "webp": [
-          {
-            "src": "/images/processed/gairah/14-480.webp",
-            "width": 480,
-            "height": 720
-          },
-          {
-            "src": "/images/processed/gairah/14-654.webp",
-            "width": 654,
-            "height": 981
-          }
-        ]
-      }
-    },
-    "15.jpg": {
-      "width": 1054,
-      "height": 1581,
-      "placeholder": "data:image/webp;base64,UklGRqgAAABXRUJQVlA4IJwAAADQBACdASoYACQAPwFqr08rJiSiKqwBYCAJZQDDrBZnTfVcE0uRWx94dzpXjIv0AAD+6Mm0XSBhH1o3cqhLL76fsfBYuUdK6LZhnytMYc3X4nJBPuD4ZviEJhE1k/fV1XIXs1uTY6Yw49T7ZzKoNf0HikEV1MBbNpiIjZgqIdy9RyIY88eCoy2CpEzix8zPNsNZ0u3acYL9sktAAAA=",
-      "exif": {
-        "camera": null,
-        "lens": null,
-        "focalLength": null,
-        "aperture": null,
-        "shutter": null,
-        "iso": null,
-        "date": "2026-11-30"
-      },
-      "variants": {
-        "avif": [
-          {
-            "src": "/images/processed/gairah/15-480.avif",
-            "width": 480,
-            "height": 720
-          },
-          {
-            "src": "/images/processed/gairah/15-960.avif",
-            "width": 960,
-            "height": 1440
-          },
-          {
-            "src": "/images/processed/gairah/15-1054.avif",
-            "width": 1054,
-            "height": 1581
-          }
-        ],
-        "webp": [
-          {
-            "src": "/images/processed/gairah/15-480.webp",
-            "width": 480,
-            "height": 720
-          },
-          {
-            "src": "/images/processed/gairah/15-960.webp",
-            "width": 960,
-            "height": 1440
-          },
-          {
-            "src": "/images/processed/gairah/15-1054.webp",
-            "width": 1054,
-            "height": 1581
           }
         ]
       }
     },
     "21.jpg": {
-      "width": 1184,
-      "height": 1776,
-      "placeholder": "data:image/webp;base64,UklGRqwAAABXRUJQVlA4IKAAAADwBACdASoYACQAPwF2slOrJySkJWsxYCAJZQDOsAlPPYoVrfWUWw634vD7tEc9IRgA/oiUc9PVb/qgBdn2aQp0PoeXvJvP9EU+a2h5J+a7dUwt/IJcB+r6T2NttIoEimdTRCQJxKgFNUYQmBy96N/QRZfulz3zFTIjIQK8le5Lq7y/SjU66WqF1WIOcaQIZeLuUEtPBXp1F5Us1DKAAAAA",
+      "width": 1150,
+      "height": 1725,
+      "placeholder": "data:image/webp;base64,UklGRpYAAABXRUJQVlA4IIoAAACwBACdASoYACQAPvVgq06qpSQiNVv4AVAeiWMAwoAhYAG9XGCYaUFJpYdtPlAAAP7udeZ+OEUkPyuRoSHtZnEIdG7c9gujuriyi9ZEwpO/aAmYlEDRa9k8kT9BoXEDMTjOAbwSYJIoSKYWSPnO+2VMQPyNYxWgkVzmMmpoSBaO6O3TICGRNRKtAAA=",
       "exif": {
         "camera": null,
         "lens": null,
@@ -376,9 +286,9 @@
             "height": 1440
           },
           {
-            "src": "/images/processed/hening/21-1184.avif",
-            "width": 1184,
-            "height": 1776
+            "src": "/images/processed/hening/21-1150.avif",
+            "width": 1150,
+            "height": 1725
           }
         ],
         "webp": [
@@ -393,17 +303,17 @@
             "height": 1440
           },
           {
-            "src": "/images/processed/hening/21-1184.webp",
-            "width": 1184,
-            "height": 1776
+            "src": "/images/processed/hening/21-1150.webp",
+            "width": 1150,
+            "height": 1725
           }
         ]
       }
     },
     "22.jpg": {
-      "width": 1150,
-      "height": 1725,
-      "placeholder": "data:image/webp;base64,UklGRpYAAABXRUJQVlA4IIoAAACwBACdASoYACQAPvVgq06qpSQiNVv4AVAeiWMAwoAhYAG9XGCYaUFJpYdtPlAAAP7udeZ+OEUkPyuRoSHtZnEIdG7c9gujuriyi9ZEwpO/aAmYlEDRa9k8kT9BoXEDMTjOAbwSYJIoSKYWSPnO+2VMQPyNYxWgkVzmMmpoSBaO6O3TICGRNRKtAAA=",
+      "width": 1184,
+      "height": 1776,
+      "placeholder": "data:image/webp;base64,UklGRo4AAABXRUJQVlA4IIIAAABwBQCdASoYACQAPwFyqk+rJyOiMBVaqWAgCWMAvkgLeryKW8KG8je81ECLWVjzroYPRhoAAP7r5HBOq93q23CZDx8mXzNdS5VluMlYyWjqsx301TR0ekJ6y+qPNVolZg21jr6qk3AbOjOl/tO+urohsfZj1IebmrgzZ1zHG8eN8AAA",
       "exif": {
         "camera": null,
         "lens": null,
@@ -426,9 +336,9 @@
             "height": 1440
           },
           {
-            "src": "/images/processed/hening/22-1150.avif",
-            "width": 1150,
-            "height": 1725
+            "src": "/images/processed/hening/22-1184.avif",
+            "width": 1184,
+            "height": 1776
           }
         ],
         "webp": [
@@ -443,17 +353,17 @@
             "height": 1440
           },
           {
-            "src": "/images/processed/hening/22-1150.webp",
-            "width": 1150,
-            "height": 1725
+            "src": "/images/processed/hening/22-1184.webp",
+            "width": 1184,
+            "height": 1776
           }
         ]
       }
     },
     "23.jpg": {
-      "width": 1184,
-      "height": 1776,
-      "placeholder": "data:image/webp;base64,UklGRo4AAABXRUJQVlA4IIIAAABwBQCdASoYACQAPwFyqk+rJyOiMBVaqWAgCWMAvkgLeryKW8KG8je81ECLWVjzroYPRhoAAP7r5HBOq93q23CZDx8mXzNdS5VluMlYyWjqsx301TR0ekJ6y+qPNVolZg21jr6qk3AbOjOl/tO+urohsfZj1IebmrgzZ1zHG8eN8AAA",
+      "width": 1047,
+      "height": 1570,
+      "placeholder": "data:image/webp;base64,UklGRroAAABXRUJQVlA4IK4AAABwBQCdASoYACQAPwForlCrJaQisBqoAWAgCWMAyrQUztbEDTGZvgRkGZwAlwpUKPFE0MgAAPa+IvTpPXm9APiu7fhP0f4Sp0y6TMsSi9aWMqqx4d8ZfEjGmw1B9y7hPlCVRFWZA7QOpICWiJIUxQfEXbtxUutQB0JkcCx+suUGUfwtAs50nwAlVy3rYT4abOPUggbbi6Km908g7rbQlV6vuko3d702QaWU9qhkAAA=",
       "exif": {
         "camera": null,
         "lens": null,
@@ -476,9 +386,9 @@
             "height": 1440
           },
           {
-            "src": "/images/processed/hening/23-1184.avif",
-            "width": 1184,
-            "height": 1776
+            "src": "/images/processed/hening/23-1047.avif",
+            "width": 1047,
+            "height": 1570
           }
         ],
         "webp": [
@@ -493,267 +403,17 @@
             "height": 1440
           },
           {
-            "src": "/images/processed/hening/23-1184.webp",
-            "width": 1184,
-            "height": 1776
-          }
-        ]
-      }
-    },
-    "24.jpg": {
-      "width": 1184,
-      "height": 1776,
-      "placeholder": "data:image/webp;base64,UklGRogAAABXRUJQVlA4IHwAAABQBQCdASoYACQAPwF0slOrJqSipWsxYCAJYwDPoGjfiVaFh9IEd2Jc4K73pKvP0udsgbAA/vrnDc+3exZSlqINDt4StPWR1PoiCZN042Et9vss9PwDwv2OvmTIKUYMc8bP9UT7oNndSY6eMkqDCBZeRs1IMwg2FpqwAAAA",
-      "exif": {
-        "camera": null,
-        "lens": null,
-        "focalLength": null,
-        "aperture": null,
-        "shutter": null,
-        "iso": null,
-        "date": "2026-11-30"
-      },
-      "variants": {
-        "avif": [
-          {
-            "src": "/images/processed/hening/24-480.avif",
-            "width": 480,
-            "height": 720
-          },
-          {
-            "src": "/images/processed/hening/24-960.avif",
-            "width": 960,
-            "height": 1440
-          },
-          {
-            "src": "/images/processed/hening/24-1184.avif",
-            "width": 1184,
-            "height": 1776
-          }
-        ],
-        "webp": [
-          {
-            "src": "/images/processed/hening/24-480.webp",
-            "width": 480,
-            "height": 720
-          },
-          {
-            "src": "/images/processed/hening/24-960.webp",
-            "width": 960,
-            "height": 1440
-          },
-          {
-            "src": "/images/processed/hening/24-1184.webp",
-            "width": 1184,
-            "height": 1776
-          }
-        ]
-      }
-    },
-    "25.jpg": {
-      "width": 1047,
-      "height": 1570,
-      "placeholder": "data:image/webp;base64,UklGRroAAABXRUJQVlA4IK4AAABwBQCdASoYACQAPwForlCrJaQisBqoAWAgCWMAyrQUztbEDTGZvgRkGZwAlwpUKPFE0MgAAPa+IvTpPXm9APiu7fhP0f4Sp0y6TMsSi9aWMqqx4d8ZfEjGmw1B9y7hPlCVRFWZA7QOpICWiJIUxQfEXbtxUutQB0JkcCx+suUGUfwtAs50nwAlVy3rYT4abOPUggbbi6Km908g7rbQlV6vuko3d702QaWU9qhkAAA=",
-      "exif": {
-        "camera": null,
-        "lens": null,
-        "focalLength": null,
-        "aperture": null,
-        "shutter": null,
-        "iso": null,
-        "date": "2026-11-30"
-      },
-      "variants": {
-        "avif": [
-          {
-            "src": "/images/processed/hening/25-480.avif",
-            "width": 480,
-            "height": 720
-          },
-          {
-            "src": "/images/processed/hening/25-960.avif",
-            "width": 960,
-            "height": 1440
-          },
-          {
-            "src": "/images/processed/hening/25-1047.avif",
+            "src": "/images/processed/hening/23-1047.webp",
             "width": 1047,
             "height": 1570
-          }
-        ],
-        "webp": [
-          {
-            "src": "/images/processed/hening/25-480.webp",
-            "width": 480,
-            "height": 720
-          },
-          {
-            "src": "/images/processed/hening/25-960.webp",
-            "width": 960,
-            "height": 1440
-          },
-          {
-            "src": "/images/processed/hening/25-1047.webp",
-            "width": 1047,
-            "height": 1570
-          }
-        ]
-      }
-    },
-    "26.jpg": {
-      "width": 1184,
-      "height": 1776,
-      "placeholder": "data:image/webp;base64,UklGRroAAABXRUJQVlA4IK4AAABwBQCdASoYACQAPwFwr1GrJiQisBVYAWAgCWQAp0ewARspTzmO9R+QvMdZZvvo4GzqS2pAAP7ynfuRDGq/m0NaPvttkjKRLbYNZijAdgG3MrekxPWh+Dlgu921V6pQVg42EiyMA2d9Dz8UQkghvC9IQbtKsHebhV3fqm/YbIFbjw8MrTiQVhi9uX11Vuwrr5YpNuREy7Z449Co9bcTbWM1aVnNnW17NaT6UlXgAAA=",
-      "exif": {
-        "camera": null,
-        "lens": null,
-        "focalLength": null,
-        "aperture": null,
-        "shutter": null,
-        "iso": null,
-        "date": "2026-11-30"
-      },
-      "variants": {
-        "avif": [
-          {
-            "src": "/images/processed/hening/26-480.avif",
-            "width": 480,
-            "height": 720
-          },
-          {
-            "src": "/images/processed/hening/26-960.avif",
-            "width": 960,
-            "height": 1440
-          },
-          {
-            "src": "/images/processed/hening/26-1184.avif",
-            "width": 1184,
-            "height": 1776
-          }
-        ],
-        "webp": [
-          {
-            "src": "/images/processed/hening/26-480.webp",
-            "width": 480,
-            "height": 720
-          },
-          {
-            "src": "/images/processed/hening/26-960.webp",
-            "width": 960,
-            "height": 1440
-          },
-          {
-            "src": "/images/processed/hening/26-1184.webp",
-            "width": 1184,
-            "height": 1776
-          }
-        ]
-      }
-    },
-    "27.jpg": {
-      "width": 1415,
-      "height": 943,
-      "placeholder": "data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAAAQBACdASoYABAAPwFqrU8rJiQiMAgBYCAJZwAAXGZJfOII1EByccbeQAD+i80Nd/0kWtM5FZL+X5kKPWgcriBsG12tQ7D6O206LafKUVFCCG20R2G22KSz5p/JfHwlzcLVoGQgAAA=",
-      "exif": {
-        "camera": null,
-        "lens": null,
-        "focalLength": null,
-        "aperture": null,
-        "shutter": null,
-        "iso": null,
-        "date": "2026-11-30"
-      },
-      "variants": {
-        "avif": [
-          {
-            "src": "/images/processed/hening/27-480.avif",
-            "width": 480,
-            "height": 320
-          },
-          {
-            "src": "/images/processed/hening/27-960.avif",
-            "width": 960,
-            "height": 640
-          },
-          {
-            "src": "/images/processed/hening/27-1415.avif",
-            "width": 1415,
-            "height": 943
-          }
-        ],
-        "webp": [
-          {
-            "src": "/images/processed/hening/27-480.webp",
-            "width": 480,
-            "height": 320
-          },
-          {
-            "src": "/images/processed/hening/27-960.webp",
-            "width": 960,
-            "height": 640
-          },
-          {
-            "src": "/images/processed/hening/27-1415.webp",
-            "width": 1415,
-            "height": 943
-          }
-        ]
-      }
-    },
-    "28.jpg": {
-      "width": 1184,
-      "height": 1776,
-      "placeholder": "data:image/webp;base64,UklGRrQAAABXRUJQVlA4IKgAAADQBACdASoYACQAPwF2slOrJySipWsxYCAJYwDGBAlOy+iouFyq+n/JZMLNMnogAAD+6PtxMduYBGORfbidjYbq3XtPm7Lqr2jkREfYjNKPBcgwxNzXuR+7KyULGyUxCfme/v2FuKZBdA2ABGKo/GEHXJUQUV/hCDZ4gx7L3KoRYVQ7+OhqrfIphlJ/6JiuLiKrq3Q0PrXyihV1EiDvRnBVgaR0IgLQAAA=",
-      "exif": {
-        "camera": null,
-        "lens": null,
-        "focalLength": null,
-        "aperture": null,
-        "shutter": null,
-        "iso": null,
-        "date": "2026-11-30"
-      },
-      "variants": {
-        "avif": [
-          {
-            "src": "/images/processed/hening/28-480.avif",
-            "width": 480,
-            "height": 720
-          },
-          {
-            "src": "/images/processed/hening/28-960.avif",
-            "width": 960,
-            "height": 1440
-          },
-          {
-            "src": "/images/processed/hening/28-1184.avif",
-            "width": 1184,
-            "height": 1776
-          }
-        ],
-        "webp": [
-          {
-            "src": "/images/processed/hening/28-480.webp",
-            "width": 480,
-            "height": 720
-          },
-          {
-            "src": "/images/processed/hening/28-960.webp",
-            "width": 960,
-            "height": 1440
-          },
-          {
-            "src": "/images/processed/hening/28-1184.webp",
-            "width": 1184,
-            "height": 1776
           }
         ]
       }
     },
     "31.jpg": {
-      "width": 796,
-      "height": 1194,
-      "placeholder": "data:image/webp;base64,UklGRggBAABXRUJQVlA4IPwAAAAwBgCdASoYACQAPwFwsVCrJiSiqqoBYCAJQBZwAgZtcr9iPpyxZI1lp4lJxovSJWUwB0Z6w+FnMLgAAP6Gd4VLy06YVwYNpkPghCHh+rDpGEDArwiWSCQ/a4xK72Nu9uwUnEkWPppmaPuhuAo2Uvrq7u7u4zjqBsFAQRQU9P6RHZAttZ5lWT4DZl4XEyYEqNFM3i5AhHJgCINqYN/S1z7eDKMM0RTOZPgo6XYI8JHMVWWHuTjngcWBcrVCfHcGNRdepQFfo9jIR9NpTktuLtC+uv0xGOUNQPhR8L4s9hKvbM/c6TCBhxxMTbVsRqnSzf84gx8zOnAhAKhoAAA=",
+      "width": 947,
+      "height": 1421,
+      "placeholder": "data:image/webp;base64,UklGRpwAAABXRUJQVlA4IJAAAABQBQCdASoYACQAPwFws1IrJiSjqrgKAWAgCWMAwrOwARwdYnUuwhVDNKFBJ0+UD7e3uIAA/uMufNlRo7FINFwhURg+AxwD35+LFsVYix3mp8+xSPyFgoG0z8uGb2fuTrha/FqZUe9RiU5opx1xOCRsN/Kr4b5RxyNv03GljjHOLWLZX+t/dmCbYE0ufiQAAAA=",
       "exif": {
         "camera": null,
         "lens": null,
@@ -771,9 +431,9 @@
             "height": 720
           },
           {
-            "src": "/images/processed/jejak/31-796.avif",
-            "width": 796,
-            "height": 1194
+            "src": "/images/processed/jejak/31-947.avif",
+            "width": 947,
+            "height": 1421
           }
         ],
         "webp": [
@@ -783,17 +443,17 @@
             "height": 720
           },
           {
-            "src": "/images/processed/jejak/31-796.webp",
-            "width": 796,
-            "height": 1194
+            "src": "/images/processed/jejak/31-947.webp",
+            "width": 947,
+            "height": 1421
           }
         ]
       }
     },
     "32.jpg": {
-      "width": 947,
-      "height": 1421,
-      "placeholder": "data:image/webp;base64,UklGRpwAAABXRUJQVlA4IJAAAABQBQCdASoYACQAPwFws1IrJiSjqrgKAWAgCWMAwrOwARwdYnUuwhVDNKFBJ0+UD7e3uIAA/uMufNlRo7FINFwhURg+AxwD35+LFsVYix3mp8+xSPyFgoG0z8uGb2fuTrha/FqZUe9RiU5opx1xOCRsN/Kr4b5RxyNv03GljjHOLWLZX+t/dmCbYE0ufiQAAAA=",
+      "width": 1001,
+      "height": 1501,
+      "placeholder": "data:image/webp;base64,UklGRgABAABXRUJQVlA4IPQAAAAQBwCdASoYACQAPwFwtFIrJiUiqrgKAWAgCWQAqSa973eI/wdJAj0ockSdQ5aMLxQ0m5vhz85WwZ1U36BvhixMAAD+uQEL4GZsa3YcRjqz5HUPGMHg9imThjGMGdCQpwMNqBzehVGt18G2Ft8OBjgyGh5QVMWThH0FgroNSXet641mKDZlqQUFsN4HgC7ZTqUBBiCPbmg/oP24Ut9BvRN+4j1BraDLzr0ppX+P2UBiuMEpINwk7V+P6LK25jhSEbDZwnsSWrBV0IGR976g0mXqldTqy9XveF3lmqnC+KBDz3QNwpJ0sdTOV22EtQEAthApI3AA",
       "exif": {
         "camera": null,
         "lens": null,
@@ -811,9 +471,14 @@
             "height": 720
           },
           {
-            "src": "/images/processed/jejak/32-947.avif",
-            "width": 947,
-            "height": 1421
+            "src": "/images/processed/jejak/32-960.avif",
+            "width": 960,
+            "height": 1440
+          },
+          {
+            "src": "/images/processed/jejak/32-1001.avif",
+            "width": 1001,
+            "height": 1501
           }
         ],
         "webp": [
@@ -823,17 +488,22 @@
             "height": 720
           },
           {
-            "src": "/images/processed/jejak/32-947.webp",
-            "width": 947,
-            "height": 1421
+            "src": "/images/processed/jejak/32-960.webp",
+            "width": 960,
+            "height": 1440
+          },
+          {
+            "src": "/images/processed/jejak/32-1001.webp",
+            "width": 1001,
+            "height": 1501
           }
         ]
       }
     },
     "33.jpg": {
-      "width": 1001,
-      "height": 1501,
-      "placeholder": "data:image/webp;base64,UklGRgABAABXRUJQVlA4IPQAAAAQBwCdASoYACQAPwFwtFIrJiUiqrgKAWAgCWQAqSa973eI/wdJAj0ockSdQ5aMLxQ0m5vhz85WwZ1U36BvhixMAAD+uQEL4GZsa3YcRjqz5HUPGMHg9imThjGMGdCQpwMNqBzehVGt18G2Ft8OBjgyGh5QVMWThH0FgroNSXet641mKDZlqQUFsN4HgC7ZTqUBBiCPbmg/oP24Ut9BvRN+4j1BraDLzr0ppX+P2UBiuMEpINwk7V+P6LK25jhSEbDZwnsSWrBV0IGR976g0mXqldTqy9XveF3lmqnC+KBDz3QNwpJ0sdTOV22EtQEAthApI3AA",
+      "width": 770,
+      "height": 1155,
+      "placeholder": "data:image/webp;base64,UklGRi4BAABXRUJQVlA4ICIBAACQBgCdASoYACQAPwF0s1MrJqSipWsxYCAJZAC1A1MKsAReO8+TrokdQMpFDsrwOoPP/N0X2NB51hU76JyAAPwut+5/nZW201bCdHCWQB+59i9iE8wkvBrZ0dc35+cJG0Pgte7lTWaOyOwUclDz6lAn+NiyTBJZC4fsY0S6wRO4KY496+YlourOdswgqvisMDFMz5eZOh3sj8Z9oR7vd/mH9sVoxTXDiMTtc+m9pN4QDb53zmWTiHdxLYGFDRqqnsCw11zlCzRldPFFH9J/VfQ9VTQ5qVoT/wA+UDzADpscmSPh4WHqKM3vp+Q7UcKZQUcB3mMXJcS3MT7AdcTw0UPLNCPkmU3Wztl44Z1DVNgKa/HQZlKrU3DYcMu8d2gOnaAAAA==",
       "exif": {
         "camera": null,
         "lens": null,
@@ -851,14 +521,9 @@
             "height": 720
           },
           {
-            "src": "/images/processed/jejak/33-960.avif",
-            "width": 960,
-            "height": 1440
-          },
-          {
-            "src": "/images/processed/jejak/33-1001.avif",
-            "width": 1001,
-            "height": 1501
+            "src": "/images/processed/jejak/33-770.avif",
+            "width": 770,
+            "height": 1155
           }
         ],
         "webp": [
@@ -868,102 +533,7 @@
             "height": 720
           },
           {
-            "src": "/images/processed/jejak/33-960.webp",
-            "width": 960,
-            "height": 1440
-          },
-          {
-            "src": "/images/processed/jejak/33-1001.webp",
-            "width": 1001,
-            "height": 1501
-          }
-        ]
-      }
-    },
-    "34.jpg": {
-      "width": 1010,
-      "height": 1515,
-      "placeholder": "data:image/webp;base64,UklGRgIBAABXRUJQVlA4IPYAAAAQBgCdASoYACQAPwFysFIrJqSipWzJYCAJQBZZhtKiQqPKiIcCJERn1+Syu1C81SYhwkkMY1d4oAAA/uwH8X9n6QDbffkPvkE7GzKTEZHFenctq+hRQiOn0ghrQFjob8WjonSv79Q1zMf9qP067hE0TuEEH+PJvLLEIJb56niGq0nE6I7udrpCcFacnEhn8WpujQm6mSHn/U4ZbloRNSmJKNq+AhAEGgwomlslc7Q/c7Gl/Ugy1nhPz0OD+85XbWLKfT+e4oDYG7hJvOk7++JUh5rTNe+iBfzioYyT96Xm/q7aeeLd5elXo+NKDg9NfHpH6cMyAAA=",
-      "exif": {
-        "camera": null,
-        "lens": null,
-        "focalLength": null,
-        "aperture": null,
-        "shutter": null,
-        "iso": null,
-        "date": "2026-11-30"
-      },
-      "variants": {
-        "avif": [
-          {
-            "src": "/images/processed/jejak/34-480.avif",
-            "width": 480,
-            "height": 720
-          },
-          {
-            "src": "/images/processed/jejak/34-960.avif",
-            "width": 960,
-            "height": 1440
-          },
-          {
-            "src": "/images/processed/jejak/34-1010.avif",
-            "width": 1010,
-            "height": 1515
-          }
-        ],
-        "webp": [
-          {
-            "src": "/images/processed/jejak/34-480.webp",
-            "width": 480,
-            "height": 720
-          },
-          {
-            "src": "/images/processed/jejak/34-960.webp",
-            "width": 960,
-            "height": 1440
-          },
-          {
-            "src": "/images/processed/jejak/34-1010.webp",
-            "width": 1010,
-            "height": 1515
-          }
-        ]
-      }
-    },
-    "35.jpg": {
-      "width": 770,
-      "height": 1155,
-      "placeholder": "data:image/webp;base64,UklGRi4BAABXRUJQVlA4ICIBAACQBgCdASoYACQAPwF0s1MrJqSipWsxYCAJZAC1A1MKsAReO8+TrokdQMpFDsrwOoPP/N0X2NB51hU76JyAAPwut+5/nZW201bCdHCWQB+59i9iE8wkvBrZ0dc35+cJG0Pgte7lTWaOyOwUclDz6lAn+NiyTBJZC4fsY0S6wRO4KY496+YlourOdswgqvisMDFMz5eZOh3sj8Z9oR7vd/mH9sVoxTXDiMTtc+m9pN4QDb53zmWTiHdxLYGFDRqqnsCw11zlCzRldPFFH9J/VfQ9VTQ5qVoT/wA+UDzADpscmSPh4WHqKM3vp+Q7UcKZQUcB3mMXJcS3MT7AdcTw0UPLNCPkmU3Wztl44Z1DVNgKa/HQZlKrU3DYcMu8d2gOnaAAAA==",
-      "exif": {
-        "camera": null,
-        "lens": null,
-        "focalLength": null,
-        "aperture": null,
-        "shutter": null,
-        "iso": null,
-        "date": "2026-11-30"
-      },
-      "variants": {
-        "avif": [
-          {
-            "src": "/images/processed/jejak/35-480.avif",
-            "width": 480,
-            "height": 720
-          },
-          {
-            "src": "/images/processed/jejak/35-770.avif",
-            "width": 770,
-            "height": 1155
-          }
-        ],
-        "webp": [
-          {
-            "src": "/images/processed/jejak/35-480.webp",
-            "width": 480,
-            "height": 720
-          },
-          {
-            "src": "/images/processed/jejak/35-770.webp",
+            "src": "/images/processed/jejak/33-770.webp",
             "width": 770,
             "height": 1155
           }

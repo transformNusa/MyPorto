@@ -10,6 +10,7 @@ const photosDirectory = path.join(root, "src", "data");
 const outputDirectory = path.join(root, "public", "images", "processed");
 const manifestPath = path.join(root, "src", "generated", "photo-manifest.json");
 const requestedWidths = [480, 960, 1600, 2400];
+const displayedPhotosPerRoll = 3;
 
 const manifest = { photos: {} };
 
@@ -125,7 +126,7 @@ await mkdir(outputDirectory, { recursive: true });
 const rollFiles = await findRollFiles(rollsDirectory);
 for (const rollFile of rollFiles) {
   const roll = JSON.parse(await readFile(rollFile, "utf8"));
-  for (const photo of roll.photos) {
+  for (const photo of roll.photos.slice(0, displayedPhotosPerRoll)) {
     await processPhoto(roll, photo);
   }
 }
