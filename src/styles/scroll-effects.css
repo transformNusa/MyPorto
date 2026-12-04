@@ -1,0 +1,287 @@
+/* ============================================
+   SCROLL EFFECTS STYLES
+   Enhanced scroll interactions for MasAlipPhoto
+   ============================================ */
+
+/* 1. SCROLL PROGRESS BAR */
+.scroll-progress-bar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(
+    90deg,
+    var(--accent) 0%,
+    #FFB84D 50%,
+    var(--accent) 100%
+  );
+  transform-origin: left center;
+  transform: scaleX(0);
+  z-index: 1000;
+  pointer-events: none;
+  box-shadow: 0 0 8px rgba(255, 165, 0, 0.6);
+}
+
+/* Glow effect when scrolling */
+@keyframes progress-glow {
+  0%, 100% {
+    opacity: 0.8;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+.scroll-progress-bar::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 60px;
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 165, 0, 0.8)
+  );
+  animation: progress-glow 2s ease-in-out infinite;
+}
+
+/* 2. ENHANCED PARALLAX FRAMES */
+.portrait-frame {
+  overflow: hidden;
+  will-change: transform;
+}
+
+.portrait-frame img {
+  will-change: transform;
+  transition: transform 0.3s ease-out;
+}
+
+/* 3. SMOOTH SCROLL BEHAVIOR */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Disable smooth scroll for reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  
+  .scroll-progress-bar {
+    display: none;
+  }
+  
+  .portrait-frame img {
+    will-change: auto;
+  }
+}
+
+/* 4. ROLL SECTION AMBIENT BACKGROUND */
+.photography-page {
+  transition: background-color 1.2s ease;
+  background: radial-gradient(
+    ellipse at center top,
+    var(--selected-ambient, transparent) 0%,
+    transparent 60%
+  );
+}
+
+/* 5. ENHANCED CAMERA CURSOR */
+[data-camera-cursor] {
+  pointer-events: none;
+  will-change: transform;
+  transition: opacity 0.3s ease;
+}
+
+/* Add glow to cursor mark when hovering frames */
+.portrait-frame:hover ~ [data-camera-cursor] .camera-cursor__mark {
+  box-shadow: 0 0 12px var(--accent),
+              0 0 24px rgba(255, 165, 0, 0.4);
+  transform: scale(1.1);
+}
+
+.camera-cursor__mark {
+  transition: transform 0.2s ease, box-shadow 0.3s ease;
+}
+
+/* 6. FRAME COUNTER ENHANCEMENT */
+[data-frame-counter] {
+  will-change: transform, opacity;
+  display: inline-block;
+}
+
+/* 7. STORY SCREEN CARDS */
+.photo-story-screen {
+  will-change: transform, opacity;
+}
+
+/* 8. ROLL SECTION HEADERS */
+.roll-section__heading {
+  will-change: transform, opacity;
+}
+
+.roll-section__heading h2 {
+  position: relative;
+  display: inline-block;
+}
+
+/* Animated underline on scroll */
+.roll-section__heading h2::after {
+  content: '';
+  position: absolute;
+  bottom: -8px;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background: var(--accent);
+  transition: width 0.8s cubic-bezier(0.65, 0, 0.35, 1);
+}
+
+.roll-section.is-visible .roll-section__heading h2::after {
+  width: 100%;
+}
+
+/* 9. PROJECT CARDS (Code page) */
+.project-card {
+  will-change: transform, opacity;
+  transition: transform 0.3s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-4px) !important;
+}
+
+/* 10. INVITATION SECTION GLOW */
+.next-frame-invitation {
+  position: relative;
+  will-change: transform, opacity;
+}
+
+.next-frame-invitation::before {
+  content: '';
+  position: absolute;
+  inset: -20px;
+  background: radial-gradient(
+    circle at center,
+    rgba(255, 165, 0, 0.08) 0%,
+    transparent 70%
+  );
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.6s ease;
+}
+
+.next-frame-invitation.is-visible::before {
+  opacity: 1;
+}
+
+/* 11. SCROLL SNAP (Optional - can be toggled) */
+/* Uncomment to enable scroll snap behavior */
+/*
+.roll-list {
+  scroll-snap-type: y proximity;
+  scroll-padding-top: 100px;
+}
+
+.roll-section {
+  scroll-snap-align: start;
+  scroll-snap-stop: normal;
+}
+*/
+
+/* 12. LOADING SKELETONS for images being lazy loaded */
+.portrait-frame img[loading="lazy"] {
+  background: linear-gradient(
+    90deg,
+    var(--surface) 0%,
+    var(--line) 50%,
+    var(--surface) 100%
+  );
+  background-size: 200% 100%;
+  animation: skeleton-loading 1.5s ease-in-out infinite;
+}
+
+@keyframes skeleton-loading {
+  0% {
+    background-position: 200% 0;
+  }
+  100% {
+    background-position: -200% 0;
+  }
+}
+
+.portrait-frame img[loading="lazy"][src] {
+  animation: none;
+  background: none;
+}
+
+/* 13. PERFORMANCE OPTIMIZATIONS */
+.portrait-frame,
+.photo-story-screen,
+.project-card,
+.roll-section__heading {
+  transform: translateZ(0);
+  backface-visibility: hidden;
+  perspective: 1000px;
+}
+
+/* 14. HOVER LIFT EFFECT on interactive elements */
+.rasa-picker a,
+.site-nav a,
+.about-page__contact-links a {
+  transition: transform 0.2s ease, color 0.2s ease;
+}
+
+.rasa-picker a:hover,
+.site-nav a:hover,
+.about-page__contact-links a:hover {
+  transform: translateY(-2px);
+}
+
+/* 15. SUBTLE FADE for sections entering viewport */
+.about-page section,
+.code-section-heading {
+  will-change: transform, opacity;
+}
+
+/* 16. MOBILE OPTIMIZATIONS */
+@media (max-width: 768px) {
+  .scroll-progress-bar {
+    height: 2px;
+  }
+  
+  /* Reduce parallax intensity on mobile */
+  .portrait-frame img {
+    transform: none !important;
+  }
+  
+  /* Disable camera cursor on touch devices */
+  @media (hover: none) {
+    [data-camera-cursor] {
+      display: none;
+    }
+  }
+}
+
+/* 17. HIGH CONTRAST MODE support */
+@media (prefers-contrast: high) {
+  .scroll-progress-bar {
+    background: var(--accent);
+    box-shadow: none;
+  }
+  
+  .scroll-progress-bar::after {
+    display: none;
+  }
+}
+
+/* 18. PRINT STYLES */
+@media print {
+  .scroll-progress-bar,
+  [data-camera-cursor] {
+    display: none !important;
+  }
+}

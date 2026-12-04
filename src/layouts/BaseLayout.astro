@@ -43,6 +43,9 @@ if (!logoSrc) throw new Error("Missing processed site logo logo.png.");
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <title>{title} — {site.displayName}</title>
     <ClientRouter />
+    <script>
+      import "../scripts/scroll-effects.ts";
+    </script>
   </head>
   <body data-world={world} class:list={[world === "positive" && "world-positive"]}>
     <a class="skip-link" href="#main">Langsung ke isi</a>
